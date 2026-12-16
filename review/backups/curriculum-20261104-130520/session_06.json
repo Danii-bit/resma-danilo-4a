@@ -1,0 +1,36 @@
+{
+  "id": 6,
+  "session": 6,
+  "title": "The Safe Road",
+  "location": "The road to school",
+  "environment": "road",
+  "illustration": "road",
+  "map_note": "Where safety is learned",
+  "map_position": {
+    "x": 0.68,
+    "y": 0.675
+  },
+  "is_placeholder": true,
+  "content_ready": false,
+  "content_status": "awaiting_source",
+  "content_note": "The story passage, the 5 comprehension questions and their answer key for this session have not been supplied yet. The session is registered and its PLAY game is built, and it will open as soon as the source material arrives.",
+  "required_score": 0.8,
+  "description": "The session flow for this story is ready. Its own text is still on the way.",
+  "competency": "Understand vocabulary in context; identify key details and event order; interpret actions and decisions, including problem and solution.",
+  "learn_title": "Learn About Road Safety",
+  "learn_intro": "Learn the words that describe staying safe on the road.",
+  "learn_body": [],
+  "designated_game": "sentence_builder",
+  "expected_question_count": 5,
+  "expected_simulate": [
+    "Arrange the sentence.",
+    "Complete the sentence.",
+    "Match an action with its purpose."
+  ],
+  "explore_questions": [],
+  "pages": [],
+  "vocabulary": [],
+  "word_help": {},
+  "activities": [],
+  "game_content": {}
+}

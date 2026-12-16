@@ -1,0 +1,65 @@
+Grade 4 Reading Application: Session Flow (Sessions 1–8)
+Each session follows four steps: LEARN, EXPLORE, SIMULATE, PLAY
+Session
+| Learning Competency
+| Step 1: LEARN
+| Step 2: EXPLORE
+| Step 3: SIMULATE
+| Step 4: PLAY
+|
+Session 1
+| Identify the main idea and key details; understand words through context and multilingual support; explain how events support the main idea.
+| The Main Idea and Key Details (vocabulary: arranged, watered, cooperation, household, responsibility)
+| Story: "A Loving Family" + 5 comprehension questions
+| Main idea or detail? Complete the sentence. Explain the word.
+| Build the Main Idea
+|
+Session 2
+| Identify word meanings, recognize important details, identify the main idea, and draw a conclusion from characters' actions.
+| Learn About Helpful Neighbors (vocabulary cards)
+| Story: "The Helpful Neighbors" + 6 questions
+| Practice: meaning, details, main idea, conclusion
+| Word Search
+|
+Session 3
+| Identify key details and arrange events in sequence (beginning, middle, ending).
+| Learn About Story Sequence (first, next, then, finally)
+| Story: "A Sunday Visit" + 6 questions
+| Practice arranging events in order
+| Put the Pictures in Order
+|
+Session 4
+| Identify the main idea and supporting details; use context clues and multilingual support to understand unfamiliar words.
+| Learn About Context Clues
+| Story: "The Helpful Classmates" + 5 questions
+| Find the context clue. Main idea or supporting detail? Reread and select.
+| Word Hunt
+|
+Session 5
+| Identify the main idea and key details; sequence actions; understand vocabulary about a school experience.
+| Learn About Our School Garden
+| Story: "Our School Garden" + 5 questions
+| Put garden steps in order. Match the word. Find the supporting detail.
+| Grow the Word Garden
+|
+Session 6
+| Understand vocabulary in context; identify key details and event order; interpret actions and decisions (problem-solution).
+| Learn About Road Safety
+| Story: "The Safe Road" + 5 questions
+| Arrange the sentence. Complete the sentence. Match action and purpose.
+| Tap to Make a Sentence
+|
+Session 7
+| Identify the main idea and key details; understand vocabulary; draw conclusions about community cooperation.
+| Learn About Helping Our Barangay
+| Story: "Helping Our Barangay" + 5 questions
+| Match person and action. Choose the supporting detail. Vocabulary in context.
+| Barangay Mission Board
+|
+Session 8
+| Identify the main idea and key details; draw conclusions; use vocabulary support to understand a story about a local community.
+| Learn About Our Place
+| Story: "Learning About Our Place" + 5 questions
+| Main idea and details. Identify the detail. Vocabulary sentence. Draw a conclusion.
+| The Story Treasure Quest
+|

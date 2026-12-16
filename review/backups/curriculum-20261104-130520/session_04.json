@@ -1,0 +1,36 @@
+{
+  "id": 4,
+  "session": 4,
+  "title": "The Helpful Classmates",
+  "location": "The classroom",
+  "environment": "school",
+  "illustration": "school",
+  "map_note": "Where clues hide",
+  "map_position": {
+    "x": 0.7,
+    "y": 0.425
+  },
+  "is_placeholder": true,
+  "content_ready": false,
+  "content_status": "awaiting_source",
+  "content_note": "The story passage, the 5 comprehension questions and their answer key for this session have not been supplied yet. The session is registered and its PLAY game is built, and it will open as soon as the source material arrives.",
+  "required_score": 0.8,
+  "description": "The session flow for this story is ready. Its own text is still on the way.",
+  "competency": "Identify the main idea and supporting details; use context clues and multilingual support to understand unfamiliar words.",
+  "learn_title": "Learn About Context Clues",
+  "learn_intro": "Use context clues to work out the meaning of a word you do not know yet.",
+  "learn_body": [],
+  "designated_game": "word_hunt",
+  "expected_question_count": 5,
+  "expected_simulate": [
+    "Find the context clue.",
+    "Main idea or supporting detail?",
+    "Reread and select the relevant information."
+  ],
+  "explore_questions": [],
+  "pages": [],
+  "vocabulary": [],
+  "word_help": {},
+  "activities": [],
+  "game_content": {}
+}

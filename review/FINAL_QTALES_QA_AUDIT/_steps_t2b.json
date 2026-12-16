@@ -1,0 +1,6 @@
+[
+  { "tap": "arranged" },
+  { "wait": 900 },
+  { "shot": "qa_23_task2_feedback" },
+  { "dump": true }
+]

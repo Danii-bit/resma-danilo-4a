@@ -1,0 +1,29 @@
+{
+    "id":  6,
+    "title":  "The Great Banyan",
+    "location":  "The Big Tree",
+    "environment":  "big_tree",
+    "illustration":  "big_tree",
+    "map_note":  "Where the village gathers",
+    "map_position":  {
+                         "x":  0.68,
+                         "y":  0.675
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "One enormous tree shades the whole village square. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "big_tree",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of The Great Banyan will be placed here when the client supplies the localized legend material for The Big Tree."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}

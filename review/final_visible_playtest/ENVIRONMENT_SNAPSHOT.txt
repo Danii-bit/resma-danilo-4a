@@ -1,0 +1,6 @@
+﻿Environment snapshot (2026-11-09)
+App URL: http://localhost:61795
+Flutter web served by dartvm PID 94608 (listen 61795). flutter run -d chrome started 2026-11-08 23:23:55 (PID 15996) - BEFORE 2026-11-09 app-wide single-attempt/randomization fixes; running build may be stale.
+Chrome PID 37172 "Q-Tales - Google Chrome", --remote-debugging-port=62123, --user-data-dir temp flutter_tools.7d8ba343
+CDP page target 0A498016881ED41BE248E7BF3B6094DB title=Q-Tales url=http://localhost:61795/
+Flutter analyze: No issues found (2026-11-09). flutter test: 294 passed, 0 failed (2026-11-09) on current source.

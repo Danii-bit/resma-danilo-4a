@@ -1,0 +1,399 @@
+{
+  "id": 6,
+  "session": 6,
+  "title": "The Safe Road",
+  "location": "The road to school",
+  "environment": "road",
+  "illustration": "road",
+  "map_note": "Where safety is learned",
+  "map_position": {
+    "x": 0.68,
+    "y": 0.675
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Friends choose a safe path to school.",
+  "competency": "Understand vocabulary in context; identify key details and event order; interpret actions and decisions, including problem and solution.",
+  "competency_chunk": "Understanding vocabulary in context, identifying key details and event order, and interpreting actions and decisions described in a literary text.",
+  "learning_objective": "At the end of the session, learners will be able to identify the safety problem and responses in the story, explain at least five target words, and arrange words into meaningful sentences that reflect the events.",
+  "learn_title": "Learn About Road Safety",
+  "learn_intro": "Help learners understand problem-solution structure and safety-related vocabulary.",
+  "learn_body": [
+    "A short lesson explains that readers can understand a story by identifying a problem, the actions characters take, and the results of those actions."
+  ],
+  "designated_game": "sentence_builder",
+  "pages": [
+    {
+      "text": "Kyrie, Jed, and Jazzriel walked to school. Part of the road was slippery.",
+      "illustration": "road"
+    },
+    {
+      "text": "Marian Jean said, \"Look at the road conditions.\" Jean Me suggested a safer way to go. Nick said, \"Watch for cars.\"",
+      "illustration": "road"
+    },
+    {
+      "text": "The kids took the safe path. They walked cautiously. They knew to look at the road and make safe picks.",
+      "illustration": "road"
+    },
+    {
+      "text": "That keeps each pedestrian safe.",
+      "illustration": "road"
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s6_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What problem did the children notice?",
+      "choices": [
+        "Part of the road was slippery.",
+        "The school was closed.",
+        "Their books were missing."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Part of the road was slippery.",
+      "sentence": ""
+    },
+    {
+      "id": "s6_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who suggested using a safer walkway?",
+      "choices": [
+        "Jean Me",
+        "Marian Jean",
+        "Nick"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Jean Me suggested a safer way to go.",
+      "sentence": ""
+    },
+    {
+      "id": "s6_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Nick remind the children to do?",
+      "choices": [
+        "Watch for passing vehicles.",
+        "Run across the road.",
+        "Take the shortest path."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Nick said, \"Watch for cars.\"",
+      "sentence": ""
+    },
+    {
+      "id": "s6_q4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "What does “cautiously” mean?",
+      "choices": [
+        "Carefully to avoid danger or mistakes.",
+        "Very quickly.",
+        "Without looking."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Cautiously means carefully to avoid danger or mistakes.",
+      "sentence": ""
+    },
+    {
+      "id": "s6_q5",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What can we conclude from the story?",
+      "choices": [
+        "Careful decisions and awareness of road conditions can help pedestrians stay safe.",
+        "The road is never dangerous.",
+        "Children should walk alone."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Careful decisions and awareness of road conditions can help pedestrians stay safe.",
+      "sentence": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "slippery",
+      "meaning": "easy to slide on",
+      "filipino": "Madulas",
+      "cebuano": "Danlog",
+      "example": "Part of the road was slippery."
+    },
+    {
+      "word": "suggested",
+      "meaning": "offered an idea or recommendation",
+      "filipino": "Iminungkahi",
+      "cebuano": "Gisugyot",
+      "example": "Jean Me suggested a safer way to go."
+    },
+    {
+      "word": "conditions",
+      "meaning": "the way things are at a particular time",
+      "filipino": "Mga kalagayan",
+      "cebuano": "Mga kahimtang",
+      "example": "Marian Jean said, \"Look at the road conditions.\""
+    },
+    {
+      "word": "pedestrian",
+      "meaning": "a person walking along a road or path",
+      "filipino": "Taong naglalakad",
+      "cebuano": "Tawo nga naglakaw",
+      "example": "That keeps each pedestrian safe."
+    },
+    {
+      "word": "cautiously",
+      "meaning": "carefully to avoid danger or mistakes",
+      "filipino": "Nang maingat",
+      "cebuano": "Sa mabinantayong paagi",
+      "example": "They walked cautiously."
+    }
+  ],
+  "activities": [
+    {
+      "id": "s6_sim_arrange_1",
+      "type": "sentence_order",
+      "skill": "sentence_meaning",
+      "prompt": "Arrange the words to make a sentence.",
+      "hint": "Which word tells what the road was like?",
+      "explanation": "The road was slippery.",
+      "items": [
+        "The",
+        "road",
+        "was",
+        "slippery"
+      ]
+    },
+    {
+      "id": "s6_sim_arrange_2",
+      "type": "sentence_order",
+      "skill": "sentence_meaning",
+      "prompt": "Arrange the words to make a sentence.",
+      "hint": "Start with the person who suggested the safer way.",
+      "explanation": "Jean Me suggested using a safer walkway.",
+      "items": [
+        "Jean",
+        "Me",
+        "suggested",
+        "using",
+        "a",
+        "safer",
+        "walkway"
+      ]
+    },
+    {
+      "id": "s6_sim_complete",
+      "type": "complete_sentence",
+      "skill": "vocabulary",
+      "prompt": "Complete the sentence.",
+      "sentence": "The road was ______, so the children walked cautiously.",
+      "choices": [
+        "slippery",
+        "safe",
+        "careful"
+      ],
+      "answer": 0,
+      "hint": "Which word tells why the children had to be careful?",
+      "explanation": "The road was slippery, so the children walked cautiously."
+    },
+    {
+      "id": "s6_sim_action_purpose",
+      "type": "match",
+      "skill": "inference",
+      "prompt": "Match the action with its purpose.",
+      "hint": "Think about why each action keeps a pedestrian safe.",
+      "explanation": "Each action was matched with the purpose it serves.",
+      "match_pairs": [
+        {
+          "prompt": "Watch for vehicles",
+          "options": [
+            "notice possible road danger",
+            "choose a safer route",
+            "move carefully"
+          ],
+          "answer": 0,
+          "explanation": "Watching for vehicles helps notice possible road danger."
+        },
+        {
+          "prompt": "Use a safer walkway",
+          "options": [
+            "notice possible road danger",
+            "choose a safer route",
+            "move carefully"
+          ],
+          "answer": 1,
+          "explanation": "Using a safer walkway means choosing a safer route."
+        },
+        {
+          "prompt": "Walk cautiously",
+          "options": [
+            "notice possible road danger",
+            "choose a safer route",
+            "move carefully"
+          ],
+          "answer": 2,
+          "explanation": "Walking cautiously means moving carefully."
+        }
+      ]
+    },
+    {
+      "id": "s6_sim_events",
+      "type": "ordering",
+      "skill": "ordering",
+      "prompt": "Put the events in order.",
+      "hint": "Start with the problem the children saw.",
+      "explanation": "The children saw that part of the road was slippery, Jean Me suggested a safer walkway, the children took the safer walkway, and then they walked cautiously.",
+      "items": [
+        "The children saw that part of the road was slippery.",
+        "Jean Me suggested using a safer walkway.",
+        "The children took the safer walkway.",
+        "The children walked cautiously."
+      ]
+    }
+  ],
+  "game_content": {
+    "sentence_builder": {
+      "title": "Tap to Make a Sentence — Build Safe Sentences!",
+      "intro": "Build each sentence from the story, then answer the story questions.",
+      "sentences": [
+        {
+          "id": "s6_sentence_1",
+          "words": [
+            "The",
+            "road",
+            "was",
+            "slippery"
+          ],
+          "extra_words": [
+            "safe"
+          ],
+          "answer": [
+            "The",
+            "road",
+            "was",
+            "slippery"
+          ],
+          "meaning": "The road was slippery.",
+          "skill": "sentence_meaning",
+          "explanation": "The road was slippery. That was the problem in the story."
+        },
+        {
+          "id": "s6_sentence_2",
+          "words": [
+            "Jean",
+            "Me",
+            "suggested",
+            "using",
+            "a",
+            "safer",
+            "walkway"
+          ],
+          "extra_words": [
+            "carefully"
+          ],
+          "answer": [
+            "Jean",
+            "Me",
+            "suggested",
+            "using",
+            "a",
+            "safer",
+            "walkway"
+          ],
+          "meaning": "Jean Me suggested using a safer walkway.",
+          "skill": "sentence_meaning",
+          "explanation": "Jean Me suggested using a safer walkway."
+        }
+      ],
+      "questions": [
+        {
+          "id": "s6_game_q3",
+          "prompt": "Which event happened first? Tap the correct sentence.",
+          "choices": [
+            "The children walked cautiously.",
+            "The children saw that part of the road was slippery.",
+            "The children took the safer walkway."
+          ],
+          "answer": 1,
+          "skill": "ordering",
+          "explanation": "The children saw that part of the road was slippery first."
+        },
+        {
+          "id": "s6_game_q4",
+          "prompt": "What does “pedestrian” mean?",
+          "choices": [
+            "A person walking along a road or path.",
+            "A driver of a car.",
+            "A kind of road sign."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "A pedestrian is a person walking along a road or path."
+        },
+        {
+          "id": "s6_game_q5",
+          "prompt": "Which statement expresses the main lesson?",
+          "choices": [
+            "People should notice road conditions and make careful decisions to stay safe",
+            "People should always run across the road.",
+            "People should ignore the road."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "People should notice road conditions and make careful decisions to stay safe."
+        }
+      ]
+    }
+  },
+  "word_help": {
+    "a": "a word we use before one thing",
+    "and": "a word that joins two things",
+    "at": "in a place or at a time",
+    "cars": "road vehicles",
+    "cautiously": "carefully to avoid danger or mistakes",
+    "conditions": "the way things are at a particular time",
+    "each": "every one",
+    "for": "because of; intended to help",
+    "go": "move from one place to another",
+    "jazzriel": "the name of a child in the story",
+    "jean": "a name in the story",
+    "jed": "the name of a boy in the story",
+    "keeps": "makes something stay safe or in good condition",
+    "kids": "children",
+    "knew": "understood or was sure",
+    "kyrie": "the name of a child in the story",
+    "look": "turn your eyes to see",
+    "make": "create or cause",
+    "marian": "the first name of Marian Jean",
+    "me": "the person speaking",
+    "nick": "the name of a boy in the story",
+    "of": "belonging to or about",
+    "part": "a piece of something",
+    "path": "a way or track to walk on",
+    "pedestrian": "a person walking along a road or path",
+    "picks": "choices",
+    "road": "a hard way for cars and people to travel",
+    "safe": "not in danger",
+    "safer": "less likely to cause harm",
+    "said": "spoke words",
+    "school": "a place where children learn",
+    "slippery": "easy to slide on",
+    "suggested": "offered an idea or recommendation",
+    "that": "the one being talked about",
+    "the": "a word used before a known thing",
+    "they": "those people",
+    "to": "towards, or used before a verb",
+    "took": "picked up or carried",
+    "walked": "moved on foot",
+    "was": "a form of the word be, in the past",
+    "watch": "look carefully",
+    "way": "a path or method"
+  }
+}

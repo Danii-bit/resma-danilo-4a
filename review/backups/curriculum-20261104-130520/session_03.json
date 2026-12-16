@@ -1,0 +1,373 @@
+{
+  "id": 3,
+  "session": 3,
+  "title": "A Sunday Visit",
+  "location": "The church",
+  "environment": "church",
+  "illustration": "church",
+  "map_note": "Where order is learned",
+  "map_position": {
+    "x": 0.33,
+    "y": 0.3
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Three children visit the church and help an older visitor.",
+  "competency": "Identify key details and arrange events in sequence, including beginning, middle, and ending.",
+  "competency_chunk": "Identify key details and arrange the events of a literary text in the correct sequence using the beginning, middle, and ending of the story.",
+  "learning_objective": "At the end of the session, Grade 4 learners should be able to identify important story events, arrange illustrated events in chronological order, and explain the lesson about respect and helping others.",
+  "learn_title": "Learn About Story Sequence",
+  "learn_intro": "Teach learners how to recognize the order of events in a story.",
+  "learn_body": [
+    "Learners examine sample pictures and identify which event happens first and which follows.",
+    "Events happen in an order: first, next, then, and finally."
+  ],
+  "designated_game": "picture_order",
+  "pages": [
+    {
+      "illustration": "church",
+      "text": "One Sunday, John Marco, Rigie, and Reonah visited the church."
+    },
+    {
+      "illustration": "church",
+      "text": "Sweet reminded them to speak quietly and show respect for the people inside."
+    },
+    {
+      "illustration": "church",
+      "text": "During their visit, they saw an older visitor looking for a seat. Meldred kindly helped the visitor find a place to sit."
+    },
+    {
+      "illustration": "church",
+      "text": "The visitor thanked Meldred, and the children continued their visit peacefully."
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s3_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Where did John Marco, Rigie, and Reonah go?",
+      "choices": [
+        "They went to the church.",
+        "They went to the market.",
+        "They went to the river."
+      ],
+      "answer": 0,
+      "explanation": "They went to the church."
+    },
+    {
+      "id": "s3_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who reminded the children to speak quietly?",
+      "choices": [
+        "Sweet",
+        "Meldred",
+        "John Marco"
+      ],
+      "answer": 0,
+      "explanation": "Sweet reminded them to speak quietly and show respect for the people inside."
+    },
+    {
+      "id": "s3_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did the children see during their visit?",
+      "choices": [
+        "An older visitor looking for a seat.",
+        "A basket of vegetables.",
+        "A boat on the river."
+      ],
+      "answer": 0,
+      "explanation": "They saw an older visitor looking for a seat."
+    },
+    {
+      "id": "s3_q4",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who helped the older visitor?",
+      "choices": [
+        "Meldred",
+        "Sweet",
+        "The visitor"
+      ],
+      "answer": 0,
+      "explanation": "Meldred kindly helped the visitor find a place to sit."
+    },
+    {
+      "id": "s3_q5",
+      "type": "multiple_choice",
+      "skill": "ordering",
+      "prompt": "What happened after Meldred helped the visitor?",
+      "choices": [
+        "The visitor thanked Meldred.",
+        "The children left the church.",
+        "Sweet spoke loudly."
+      ],
+      "answer": 0,
+      "explanation": "The visitor thanked Meldred, and the children continued their visit peacefully."
+    },
+    {
+      "id": "s3_q6",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What lesson can we learn from the story?",
+      "choices": [
+        "We should respect others and help people who need assistance.",
+        "We should always run inside the church.",
+        "We should never speak to older people."
+      ],
+      "answer": 0,
+      "explanation": "We should respect others and help people who need assistance."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "respect",
+      "meaning": "treating others with care",
+      "filipino": "paggalang",
+      "cebuano": "pagtahod",
+      "example": "Sweet reminded them to speak quietly and show respect for the people inside."
+    },
+    {
+      "word": "visitor",
+      "meaning": "someone who comes to a place",
+      "filipino": "bisita",
+      "cebuano": "bisita",
+      "example": "They saw an older visitor looking for a seat."
+    },
+    {
+      "word": "politely",
+      "meaning": "in a respectful way",
+      "filipino": "nang magalang",
+      "cebuano": "sa matinahurong paagi",
+      "example": "Meldred kindly helped the visitor find a place to sit."
+    },
+    {
+      "word": "quietly",
+      "meaning": "without making much noise",
+      "filipino": "nang tahimik",
+      "cebuano": "sa hilom nga paagi",
+      "example": "Sweet reminded them to speak quietly."
+    },
+    {
+      "word": "guided",
+      "meaning": "showed someone where to go",
+      "filipino": "ginabayan",
+      "cebuano": "gigiyahan",
+      "example": "Meldred kindly helped the visitor find a place to sit."
+    }
+  ],
+  "word_help": {
+    "a": "a word we use before one thing",
+    "children": "young people",
+    "they": "those people",
+    "one": "the number 1",
+    "sunday": "the day of the week that comes after Saturday",
+    "john": "the name of a boy in the story",
+    "marco": "the second name of John",
+    "rigie": "the name of a girl in the story",
+    "and": "a word that joins two things together",
+    "reonah": "the name of a girl in the story",
+    "visited": "went to see a place",
+    "the": "a word we use before a thing we know",
+    "church": "the building where people worship",
+    "sweet": "the name of a girl in the story",
+    "reminded": "told someone to remember something",
+    "them": "those people",
+    "to": "towards",
+    "speak": "to say words",
+    "quietly": "without making much noise",
+    "show": "to let others see",
+    "respect": "treating others with care",
+    "for": "because of",
+    "people": "human beings",
+    "inside": "in the inner part",
+    "during": "while something is happening",
+    "their": "belonging to them",
+    "visit": "a time of going to see a place",
+    "saw": "used the eyes to see",
+    "an": "a word we use before a sound",
+    "older": "more years old",
+    "visitor": "someone who comes to a place",
+    "looking": "trying to find something",
+    "seat": "a place to sit",
+    "meldred": "the name of a child in the story",
+    "kindly": "in a gentle and helpful way",
+    "helped": "gave help",
+    "find": "to look for and get",
+    "place": "a spot or position",
+    "sit": "to rest on a seat",
+    "thanked": "said thank you",
+    "continued": "kept going",
+    "peacefully": "calmly and without trouble"
+  },
+  "activities": [
+    {
+      "id": "s3_sim_order",
+      "type": "ordering",
+      "skill": "ordering",
+      "prompt": "Arrange these events in the correct order.",
+      "hint": "What happened first, next, then and finally?",
+      "explanation": "The children visited the church, then Sweet reminded them, then Meldred helped the visitor, and last the visitor thanked Meldred.",
+      "items": [
+        "The children visited the church.",
+        "Sweet reminded the children to speak quietly.",
+        "Meldred helped the older visitor find a seat.",
+        "The visitor thanked Meldred."
+      ]
+    },
+    {
+      "id": "s3_sim_first",
+      "type": "multiple_choice",
+      "skill": "ordering",
+      "prompt": "Which event happened first?",
+      "choices": [
+        "The children visited the church.",
+        "Sweet reminded the children to speak quietly.",
+        "Meldred helped the older visitor find a seat."
+      ],
+      "answer": 0,
+      "hint": "Think about where the story begins.",
+      "explanation": "The children visited the church. That is the beginning of the story."
+    },
+    {
+      "id": "s3_sim_after_reminder",
+      "type": "multiple_choice",
+      "skill": "ordering",
+      "prompt": "Which event happened after Sweet's reminder?",
+      "choices": [
+        "The children visited the church.",
+        "Meldred helped the older visitor find a seat.",
+        "The visitor thanked Meldred."
+      ],
+      "answer": 1,
+      "hint": "What did they do after Sweet spoke to them?",
+      "explanation": "Meldred helped the older visitor find a seat."
+    },
+    {
+      "id": "s3_sim_last",
+      "type": "multiple_choice",
+      "skill": "ordering",
+      "prompt": "Which event happened last?",
+      "choices": [
+        "The children visited the church.",
+        "Sweet reminded the children to speak quietly.",
+        "The visitor thanked Meldred."
+      ],
+      "answer": 2,
+      "hint": "Think about the ending of the story.",
+      "explanation": "The visitor thanked Meldred. That is the ending."
+    },
+    {
+      "id": "s3_sim_why",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "Why is it important to arrange events correctly?",
+      "choices": [
+        "It helps us understand what happened in the story.",
+        "It makes the story longer.",
+        "It is not important at all."
+      ],
+      "answer": 0,
+      "hint": "Think about what order helps a reader.",
+      "explanation": "It helps us understand what happened in the story."
+    }
+  ],
+  "game_content": {
+    "picture_order": {
+      "title": "Put the Pictures in Order - A Sunday Visit!",
+      "intro": "Place the four pictures in the order they happened, from first to last.",
+      "cards": [
+        {
+          "id": "pic_a",
+          "label": "A",
+          "text": "John Marco, Rigie, and Reonah arrive at the church.",
+          "illustration": "church"
+        },
+        {
+          "id": "pic_b",
+          "label": "B",
+          "text": "Sweet reminds the children to speak quietly.",
+          "illustration": "church"
+        },
+        {
+          "id": "pic_c",
+          "label": "C",
+          "text": "Meldred helps an older visitor find a seat.",
+          "illustration": "church"
+        },
+        {
+          "id": "pic_d",
+          "label": "D",
+          "text": "The visitor thanks Meldred, and the children continue their visit peacefully.",
+          "illustration": "church"
+        }
+      ],
+      "questions": [
+        {
+          "id": "s3_game_q1",
+          "prompt": "What happened first in the story?",
+          "choices": [
+            "The children visited the church.",
+            "Sweet reminded them to speak quietly.",
+            "Meldred helped the older visitor."
+          ],
+          "answer": 0,
+          "skill": "ordering",
+          "explanation": "The children visited the church first."
+        },
+        {
+          "id": "s3_game_q2",
+          "prompt": "Who reminded the children to speak quietly?",
+          "choices": [
+            "Sweet",
+            "Meldred",
+            "John Marco"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Sweet reminded the children to speak quietly and show respect."
+        },
+        {
+          "id": "s3_game_q3",
+          "prompt": "What did Meldred do?",
+          "choices": [
+            "Meldred helped an older visitor find a seat.",
+            "Meldred opened the church gate.",
+            "Meldred went home."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Meldred helped an older visitor find a seat."
+        },
+        {
+          "id": "s3_game_q4",
+          "prompt": "What happened after Meldred helped the visitor?",
+          "choices": [
+            "The visitor thanked Meldred.",
+            "The children left the church.",
+            "Sweet spoke loudly."
+          ],
+          "answer": 0,
+          "skill": "ordering",
+          "explanation": "The visitor thanked Meldred, and the children continued their visit peacefully."
+        },
+        {
+          "id": "s3_game_q5",
+          "prompt": "What lesson does the story teach?",
+          "choices": [
+            "We should respect others and help people who need assistance.",
+            "We should always run inside the church.",
+            "We should never speak to older people."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "The story teaches us to respect others and to help people who need assistance."
+        }
+      ]
+    }
+  }
+}

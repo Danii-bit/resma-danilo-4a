@@ -1,0 +1,121 @@
+[word/document.xml] Technological/Pedagogical Innovation Content
+[word/document.xml] Least Learned Competency and Code:EN4LR-I-1 Comprehend literary texts.The target skills           include identifying the main idea, finding key details, sequencing events, and drawing conclusions.
+[word/document.xml] Week
+[word/document.xml] 2
+[word/document.xml] Learning Competency Chunk
+[word/document.xml] Identify the meaning of unfamiliar words in a literary text, recognize important details, identify the main idea, and draw a conclusion based on the characters’ actions.
+[word/document.xml] Learning Objective
+[word/document.xml] At the end of the session, Grade 4 learners should be able to identify the meanings of selected words, recognize important details in the story, state its main idea, and explain the lesson about helping others.
+[word/document.xml] Activity/Step 1
+[word/document.xml] Example: LEARN
+[word/document.xml] Purpose: Help learners understand vocabulary and reading comprehension skills before reading the story.
+[word/document.xml] Screen Title: Learn About Helpful Neighbors
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen displays the title, a short introduction, illustrated vocabulary cards, and navigation buttons. Each vocabulary card contains a word, a simple English meaning, a Filipino translation, and a Cebuano translation. Learners can tap a speaker icon to hear pronunciation if audio is available offline.
+[word/document.xml] The following words will be introduced:
+[word/document.xml] Elderly — an older person; matanda; tigulang.
+[word/document.xml] Kindness — being caring and helpful; kabaitan; pagkamaayo.
+[word/document.xml] Community — people living in the same area; pamayanan; komunidad.
+[word/document.xml] Assisted — helped someone; tinulungan; gitabangan.
+[word/document.xml] Carried — held and moved something; dinala; gidala.
+[word/document.xml] Learning Process:
+[word/document.xml] Learners tap each vocabulary card, read the meaning, and connect the word to its illustration. The application provides simple examples related to helping neighbors. Learners may revisit the cards whenever they encounter unfamiliar words in the story.
+[word/document.xml] Navigation: Back, Next, Word Help, and Home.
+[word/document.xml] Activity/Step 2
+[word/document.xml] Example: EXPLORE
+[word/document.xml] Purpose: Allow learners to apply their vocabulary knowledge while reading and understanding a local story.
+[word/document.xml] Screen Title: Explore the Story — The Helpful Neighbors
+[word/document.xml] Story:
+[word/document.xml] One morning, Jio saw an elderly neighbor carrying heavy bags. He noticed that the neighbor was having difficulty walking. Mark Russel and Laica came to help carry the bags. Katelyn opened the gate, while Andrei Juhneil placed the bags on the table. The elderly neighbor thanked the children for their kindness. They felt happy because they had helped someone in their community.
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen displays the story in short paragraphs with colorful illustrations. Learners can tap unfamiliar words to open Word Help, which shows the English meaning, Filipino translation, Cebuano translation, and an example when available. A progress indicator shows how much of the story has been read.
+[word/document.xml] Explore Questions:
+[word/document.xml] 1. Who noticed the elderly neighbor carrying heavy bags?
+[word/document.xml] Answer: Jio.
+[word/document.xml] 2. Whatt was the neighbor carrying?
+[word/document.xml] Answer: Heavy bags.
+[word/document.xml] 3.Who helped carry the bags?
+[word/document.xml] Answer: Mark Russel and Laica.
+[word/document.xml] 4. What did Katelyn do?
+[word/document.xml] Answer: She opened the gate.
+[word/document.xml] 5.What is the main idea of the story?
+[word/document.xml] Answer: The children helped their elderly neighbor.
+[word/document.xml] 6.What lesson can we learn from the story?
+[word/document.xml] Answer: We should be kind and help others when we can.
+[word/document.xml] Navigation: Back, Next, Read Again, and Word Help.
+[word/document.xml] Activity/Step 3
+[word/document.xml] Example: SIMULATE
+[word/document.xml] Purpose: Give learners guided practice in recognizing vocabulary, important details, and the main idea before playing the main game.
+[word/document.xml] Screen Title: Practice What You Learned
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen displays short practice questions with selectable answers, picture clues, immediate feedback, and a hint option. Learners can retry incorrect answers before moving to the game.
+[word/document.xml] Practice Tasks:
+[word/document.xml] 1.Choose the meaning of elderly.
+[word/document.xml] A. A young child
+[word/document.xml] B. An older person
+[word/document.xml] C. A school building
+[word/document.xml] Correct answer: B. An older person.
+[word/document.xml] 2.Complete the sentence: Jio saw his neighbor carrying heavy _____.
+[word/document.xml] A. bags
+[word/document.xml] B. books
+[word/document.xml] C. flowers
+[word/document.xml] Correct answer: A. bags.
+[word/document.xml] 3.Who opened the gate?
+[word/document.xml] A. Laica
+[word/document.xml] B. Katelyn
+[word/document.xml] C. Jio
+[word/document.xml] Correct answer: B. Katelyn.
+[word/document.xml] 4.Choose the best main idea.
+[word/document.xml] A. The children helped their elderly neighbor.
+[word/document.xml] B. The children went to the market.
+[word/document.xml] C. The children played inside the house.
+[word/document.xml] Correct answer: A. The children helped their elderly neighbor.
+[word/document.xml] 5.What can you conclude about the children?
+[word/document.xml] A. They are helpful.
+[word/document.xml] B. They are careless.
+[word/document.xml] C. They do not care about others.
+[word/document.xml] Correct answer: A. They are helpful.
+[word/document.xml] Feedback: Correct answers receive encouraging feedback. Incorrect answers show a short explanation and allow learners to try again.
+[word/document.xml] Navigation: Back, Try Again, Word Help, and Next to Game.
+[word/document.xml] Activity/Step 4
+[word/document.xml] Example: PLAY
+[word/document.xml] Purpose: Reinforce vocabulary learning while helping learners connect story words with the story’s details and meaning.
+[word/document.xml] Main Game: Word Search
+[word/document.xml] Screen Title: Word Search — Find the Helpful Words!
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen displays a letter grid, a list of five target words, a progress indicator, and buttons for Hint, Word Help, Check, and Finish. The words are hidden horizontally or vertically in the grid. Learners select the letters that form each target word. The game provides feedback after each selection.
+[word/document.xml] Words to Find:
+[word/document.xml] KINDNESS
+[word/document.xml] ELDERLY
+[word/document.xml] COMMUNITY
+[word/document.xml] ASSISTED
+[word/document.xml] CARRIED
+[word/document.xml] Game Instructions:
+[word/document.xml] Read the list of target words.
+[word/document.xml] Find each word in the letter grid.
+[word/document.xml] Select the letters that form the word.
+[word/document.xml] Use Word Help if you need to review a meaning.
+[word/document.xml] Find all five words, then select Finish.
+[word/document.xml] Answer the comprehension questions that appear after the word search.
+[word/document.xml] Post-Game Questions:
+[word/document.xml] 1.Who noticed the elderly neighbor?
+[word/document.xml] Answer: Jio.
+[word/document.xml] 2.What does kindness mean?
+[word/document.xml] Answer: Being caring and helpful.
+[word/document.xml] 3.What did Mark Russel and Laica do?
+[word/document.xml] Answer: They helped carry the bags.
+[word/document.xml] 4.What is the main idea of the story?
+[word/document.xml] Answer: The children helped their elderly neighbor.
+[word/document.xml] 5.What lesson does the story teach?
+[word/document.xml] Answer: We should help others and show kindness.
+[word/document.xml] Scoring and Feedback:
+[word/document.xml] Each correctly found word: 1 point, for a total of 5 points.
+[word/document.xml] Each correctly answered comprehension question: 1 point, for a total of 5 points.
+[word/document.xml] Maximum score: 10 points.
+[word/document.xml] The application displays the score, gives encouraging feedback, and allows learners to review missed words and questions. Hints and retries are available to support learning.
+[word/document.xml] Individual Mode: One learner completes the word search and questions independently.
+[word/document.xml] Partner Mode: Two learners share the screen, take turns finding words, and discuss the story questions before submitting their answers.
+[word/document.xml] Expected Learning Outcome: Learners improve their vocabulary, identify key details and the main idea, and draw a conclusion about kindness from the story.
+[word/header1.xml] center-25400
+[word/header1.xml] Republic of the Philippines
+[word/header1.xml] North Eastern Mindanao State University

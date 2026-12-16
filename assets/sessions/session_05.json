@@ -1,0 +1,368 @@
+{
+  "id": 5,
+  "session": 5,
+  "title": "Our School Garden",
+  "location": "The school garden",
+  "environment": "garden",
+  "illustration": "garden",
+  "map_note": "Where words grow",
+  "map_position": {
+    "x": 0.32,
+    "y": 0.55
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Five pupils care for their school garden together.",
+  "competency": "Identify the main idea and key details; sequence actions; understand vocabulary about a school experience.",
+  "competency_chunk": "Identifying the main idea and key details, sequencing actions, and understanding vocabulary related to a familiar school experience.",
+  "learning_objective": "At the end of the session, learners will be able to identify the important steps in caring for a school garden, explain at least five target words, and answer comprehension questions based on the story.",
+  "learn_title": "Learn About Our School Garden",
+  "learn_intro": "Help learners understand key details, sequencing, and garden-related vocabulary.",
+  "learn_body": [
+    "The lesson explains that readers can understand a story by noticing the characters' actions and how those actions connect to the main idea."
+  ],
+  "designated_game": "word_garden",
+  "pages": [
+    {
+      "text": "Jomel and Ricks John got the soil ready.",
+      "illustration": "garden"
+    },
+    {
+      "text": "Ayerah put the seedlings in the garden. Cassandra gave them water. Danilo pulled the weeds.",
+      "illustration": "garden"
+    },
+    {
+      "text": "The plants began to grow. The kids said, \"We will maintain the garden. We will come regularly, once a week.\"",
+      "illustration": "garden"
+    },
+    {
+      "text": "They worked as a team. They saw that plants need care. They saw that kids can do a lot when they work together.",
+      "illustration": "garden"
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s5_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Jomel and Ricks John prepare?",
+      "choices": [
+        "They prepared the soil.",
+        "They planted the seedlings.",
+        "They pulled the weeds."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Jomel and Ricks John got the soil ready.",
+      "sentence": ""
+    },
+    {
+      "id": "s5_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who planted the seedlings?",
+      "choices": [
+        "Ayerah",
+        "Cassandra",
+        "Danilo"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Ayerah put the seedlings in the garden.",
+      "sentence": ""
+    },
+    {
+      "id": "s5_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who watered the plants?",
+      "choices": [
+        "Cassandra",
+        "Ayerah",
+        "Jomel"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Cassandra gave them water.",
+      "sentence": ""
+    },
+    {
+      "id": "s5_q4",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "Why did Danilo remove the weeds?",
+      "choices": [
+        "To help the garden plants grow more easily.",
+        "To make the garden look empty.",
+        "To take the seedlings home."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "To help the garden plants grow more easily.",
+      "sentence": ""
+    },
+    {
+      "id": "s5_q5",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "What is the main idea?",
+      "choices": [
+        "The pupils worked together to care for their school garden.",
+        "The pupils played in the garden.",
+        "The pupils bought new plants."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "The pupils worked together to care for their school garden.",
+      "sentence": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "seedlings",
+      "meaning": "young plants",
+      "filipino": "Mga punla",
+      "cebuano": "Mga punla",
+      "example": "Ayerah put the seedlings in the garden."
+    },
+    {
+      "word": "regularly",
+      "meaning": "at repeated or planned times",
+      "filipino": "Nang regular",
+      "cebuano": "Kanunay sa gitakdang panahon",
+      "example": "The kids said, \"We will come regularly, once a week.\""
+    },
+    {
+      "word": "maintain",
+      "meaning": "take care of something so it stays in good condition",
+      "filipino": "Alagaan",
+      "cebuano": "Atimanon",
+      "example": "The kids said, \"We will maintain the garden.\""
+    },
+    {
+      "word": "soil",
+      "meaning": "the top layer of earth where plants can grow",
+      "filipino": "Lupa",
+      "cebuano": "Yuta",
+      "example": "Jomel and Ricks John got the soil ready."
+    },
+    {
+      "word": "weeds",
+      "meaning": "plants growing where they are not wanted",
+      "filipino": "Mga damo",
+      "cebuano": "Mga sagbot",
+      "example": "Danilo pulled the weeds."
+    }
+  ],
+  "activities": [
+    {
+      "id": "s5_sim_steps",
+      "type": "ordering",
+      "skill": "ordering",
+      "prompt": "Put the garden steps in order.",
+      "hint": "Think about what must happen before a plant can grow.",
+      "explanation": "Prepare the soil, plant the seedlings, water the plants, and remove the weeds and continue caring for the garden.",
+      "items": [
+        "Prepare the soil.",
+        "Plant the seedlings.",
+        "Water the plants.",
+        "Remove the weeds and continue caring for the garden."
+      ]
+    },
+    {
+      "id": "s5_sim_match_word",
+      "type": "match",
+      "skill": "vocabulary",
+      "prompt": "Match the word.",
+      "hint": "Open Word Help if you need to review a word.",
+      "explanation": "Each garden word was matched with its meaning.",
+      "match_pairs": [
+        {
+          "prompt": "Seedlings",
+          "options": [
+            "young plants",
+            "unwanted plants",
+            "the top layer of earth"
+          ],
+          "answer": 0,
+          "explanation": "Seedlings are young plants."
+        },
+        {
+          "prompt": "Soil",
+          "options": [
+            "young plants",
+            "earth where plants grow",
+            "unwanted plants"
+          ],
+          "answer": 1,
+          "explanation": "Soil is the earth where plants grow."
+        },
+        {
+          "prompt": "Weeds",
+          "options": [
+            "unwanted plants in the garden",
+            "young plants",
+            "a garden tool"
+          ],
+          "answer": 0,
+          "explanation": "Weeds are unwanted plants in the garden."
+        },
+        {
+          "prompt": "Maintain",
+          "options": [
+            "take care of something",
+            "pull out plants",
+            "water once"
+          ],
+          "answer": 0,
+          "explanation": "Maintain means take care of something."
+        }
+      ]
+    },
+    {
+      "id": "s5_sim_supporting_detail",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Which detail supports the idea that the pupils worked together?",
+      "choices": [
+        "Different pupils prepared the soil, planted seedlings, watered plants, and removed weeds.",
+        "The garden was near the school.",
+        "The plants were green."
+      ],
+      "answer": 0,
+      "hint": "Look for the sentence that names what each pupil did.",
+      "explanation": "Different pupils prepared the soil, planted seedlings, watered plants, and removed weeds.",
+      "sentence": ""
+    }
+  ],
+  "game_content": {
+    "word_garden": {
+      "title": "Grow the Word Garden — Help the Plants Grow!",
+      "intro": "Answer each question to help the garden grow.",
+      "items": [
+        {
+          "id": "g1",
+          "word": "seedlings",
+          "plant": "seedling",
+          "prompt": "What are seedlings?",
+          "choices": [
+            "Young plants",
+            "Garden tools",
+            "Old trees"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Seedlings are young plants."
+        },
+        {
+          "id": "g2",
+          "word": "soil",
+          "plant": "soil",
+          "prompt": "Who prepared the soil?",
+          "choices": [
+            "Jomel and Ricks John",
+            "Ayerah and Cassandra",
+            "Danilo and Ayerah"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Jomel and Ricks John got the soil ready."
+        },
+        {
+          "id": "g3",
+          "word": "maintain",
+          "plant": "leaf",
+          "prompt": "What does “maintain” mean?",
+          "choices": [
+            "Take care of something",
+            "Forget about something",
+            "Pull out every plant"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Maintain means take care of something so it stays in good condition."
+        },
+        {
+          "id": "g4",
+          "word": "after",
+          "plant": "flower",
+          "prompt": "Which action happened after the soil was prepared?",
+          "choices": [
+            "The seedlings were planted.",
+            "The weeds were pulled first.",
+            "The garden was closed."
+          ],
+          "answer": 0,
+          "skill": "ordering",
+          "explanation": "After the soil was ready, Ayerah planted the seedlings."
+        },
+        {
+          "id": "g5",
+          "word": "team",
+          "plant": "plant",
+          "prompt": "What can we conclude about the pupils?",
+          "choices": [
+            "They cooperated and shared responsibility for the garden.",
+            "They each worked alone.",
+            "They did not care for the garden."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "They cooperated and shared responsibility for the garden."
+        }
+      ]
+    }
+  },
+  "word_help": {
+    "a": "a word we use before one thing",
+    "and": "a word that joins two things",
+    "as": "together in the role of",
+    "ayerah": "the name of a girl in the story",
+    "began": "started",
+    "can": "is able to",
+    "care": "looking after someone or something",
+    "cassandra": "the name of a girl in the story",
+    "come": "move towards",
+    "danilo": "the name of a boy in the story",
+    "do": "to perform an action",
+    "garden": "a place where plants grow",
+    "gave": "handed something to someone",
+    "got": "received or obtained",
+    "grow": "become bigger",
+    "in": "inside or within",
+    "john": "the name of a boy in the story",
+    "jomel": "the name of a boy in the story",
+    "kids": "children",
+    "lot": "a large amount",
+    "maintain": "take care of something so it stays in good condition",
+    "need": "must have",
+    "once": "one time",
+    "plants": "living things that grow in the ground",
+    "pulled": "moved something towards you",
+    "put": "placed something somewhere",
+    "ready": "prepared for something",
+    "regularly": "at repeated or planned times",
+    "ricks": "the first part of the name Ricks John",
+    "said": "spoke words",
+    "saw": "used the eyes to see",
+    "seedlings": "young plants",
+    "soil": "the top layer of earth where plants can grow",
+    "team": "people working together",
+    "that": "the one being talked about",
+    "the": "a word used before a known thing",
+    "them": "those people or things",
+    "they": "those people",
+    "to": "towards, or used before a verb",
+    "together": "with each other",
+    "water": "the clear liquid plants and people need",
+    "we": "the speaker and others",
+    "weeds": "plants growing where they are not wanted",
+    "week": "a period of seven days",
+    "when": "at the time that",
+    "will": "a word that shows something is going to happen",
+    "work": "a job or effort",
+    "worked": "did a job or effort"
+  }
+}

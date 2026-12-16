@@ -1,0 +1,7 @@
+[
+  { "shot": "qa_35_game_result" },
+  { "tap": "See My Story Result" },
+  { "wait": 2000 },
+  { "shot": "qa_36_story_result" },
+  { "dump": true }
+]

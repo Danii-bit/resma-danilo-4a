@@ -1,0 +1,18 @@
+[
+  { "tapRe": "^[ABC] ", "below": 300 },
+  { "shot": "qa_13_check_q2_feedback" },
+  { "tap": "Continue" },
+  { "wait": 800 },
+  { "tapRe": "^[ABC] ", "below": 300 },
+  { "wait": 800 },
+  { "tap": "Continue" },
+  { "wait": 800 },
+  { "tapRe": "^[ABC] ", "below": 300 },
+  { "wait": 800 },
+  { "tap": "Continue" },
+  { "wait": 800 },
+  { "tapRe": "^[ABC] ", "below": 300 },
+  { "wait": 1000 },
+  { "shot": "qa_14_check_done" },
+  { "dump": true }
+]

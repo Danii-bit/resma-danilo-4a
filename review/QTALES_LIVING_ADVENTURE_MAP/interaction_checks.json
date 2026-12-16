@@ -1,0 +1,8 @@
+{
+  "available_story_2_opens_intro": true,
+  "available_story_2_route_seen": true,
+  "available_story_2_node_count": 25,
+  "locked_story_3_shows_explanation": true,
+  "locked_story_3_mentions_threshold": true,
+  "locked_story_3_mentions_recovery": true
+}

@@ -1,0 +1,27 @@
+﻿const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch({ channel: 'chrome', headless: true });
+  const page = await browser.newPage({ viewport: { width: 1366, height: 768 } });
+  await page.goto('http://localhost:5180', { waitUntil: 'load', timeout: 60000 });
+  await page.waitForFunction(() => !document.getElementById('boot'), null, { timeout: 240000 });
+  await page.mouse.click(683, 443);
+  await page.waitForTimeout(1200);
+  await page.mouse.click(700, 400);
+  await page.waitForTimeout(800);
+  await page.keyboard.type('Ana', { delay: 40 });
+  await page.waitForTimeout(500);
+  await page.mouse.click(700, 532);
+  await page.waitForTimeout(800);
+  await page.keyboard.type('Ben', { delay: 40 });
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: 'review/web_shots/87_desktop_setup_filled.png' });
+  await page.mouse.click(683, 668);
+  await page.waitForTimeout(2500);
+  await page.screenshot({ path: 'review/web_shots/88_desktop_avatar1.png' });
+  await page.mouse.click(683, 668);
+  await page.waitForTimeout(2500);
+  await page.mouse.click(683, 668);
+  await page.waitForTimeout(3500);
+  await page.screenshot({ path: 'review/web_shots/89_desktop_map.png' });
+  await browser.close();
+})();

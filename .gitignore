@@ -1,0 +1,84 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# --- Q-Tales GitHub preparation (2026-12-14 audit) ---
+# Local tooling and generated output not needed to build the app
+node_modules/
+.claude/
+test-results/
+debug_symbols/
+.flutter-plugins
+
+# Android/Gradle caches and machine-local config (android/.gitignore covers
+# some of these; repeated here so they can never be staged by accident)
+**/.gradle/
+**/local.properties
+key.properties
+**/*.keystore
+**/*.jks
+
+# Python caches from tools/ and review/ scripts
+__pycache__/
+*.py[cod]
+
+# Review evidence junk: live Chrome browser profiles (contain caches,
+# downloads and browsing state) and checkpoint zip archives
+**/_chrome_profile*/
+review/checkpoints/
+
+# review/: commit text evidence only (.md/.py/.js/.txt/.csv/.json/.tsv);
+# binary capture artefacts stay local
+review/**/*.png
+review/**/*.jpg
+review/**/*.jpeg
+review/**/*.jfif
+review/**/*.gif
+review/**/*.webp
+review/**/*.mp4
+review/**/*.webm
+review/**/*.zip
+review/**/*.bak
+/flutter_*.png

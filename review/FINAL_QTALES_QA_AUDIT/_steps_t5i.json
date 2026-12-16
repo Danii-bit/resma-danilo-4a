@@ -1,0 +1,6 @@
+[
+  { "tapxy": "195,797" },
+  { "wait": 1200 },
+  { "shot": "qa_30_task5_done" },
+  { "dump": true }
+]

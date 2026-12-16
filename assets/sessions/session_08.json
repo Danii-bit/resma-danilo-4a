@@ -1,0 +1,343 @@
+{
+  "id": 8,
+  "session": 8,
+  "title": "Learning About Our Place",
+  "location": "Our place",
+  "environment": "landmark",
+  "illustration": "landmark",
+  "map_note": "Where we belong",
+  "map_position": {
+    "x": 0.67,
+    "y": 0.92
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Children learn about their community from old photographs.",
+  "competency": "Identify the main idea and key details; draw conclusions; use vocabulary support to understand a story about a local community.",
+  "competency_chunk": "Identifying the main idea and key details, drawing conclusions from a literary text, and using vocabulary support to understand a story about a local community.",
+  "learning_objective": "At the end of the session, learners will be able to identify the main idea, recognize important details, explain at least five vocabulary words, and answer comprehension questions about the story.",
+  "learn_title": "Learn About Our Place",
+  "learn_intro": "Help learners identify main ideas and key details in a story about their local community.",
+  "learn_body": [
+    "The lesson explains that readers can identify a main idea by asking what the story is mostly about and identify key details by noticing important people, objects, actions, and events."
+  ],
+  "designated_game": "treasure_quest",
+  "pages": [
+    {
+      "text": "Ivan, Thristan, and Frank saw old photographs in town.",
+      "illustration": "landmark"
+    },
+    {
+      "text": "Elvin and Jhelibeth helped them take notes. The pictures showed their home.",
+      "illustration": "landmark"
+    },
+    {
+      "text": "Many folks shared their memories. The kids heard old tales. That is a tradition.",
+      "illustration": "landmark"
+    },
+    {
+      "text": "They said, \"We can contribute. We can keep the town clean. We can help our friends.\" The kids felt glad. They want to discover more.",
+      "illustration": "landmark"
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s8_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did the children visit?",
+      "choices": [
+        "They visited a community display with old photographs.",
+        "They visited a new shopping mall.",
+        "They visited a science museum."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "They visited a community display with old photographs.",
+      "sentence": ""
+    },
+    {
+      "id": "s8_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who helped write down details?",
+      "choices": [
+        "Elvin and Jhelibeth",
+        "Ivan and Thristan",
+        "Frank and Elvin"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Elvin and Jhelibeth helped them take notes.",
+      "sentence": ""
+    },
+    {
+      "id": "s8_q3",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What can photographs help people do?",
+      "choices": [
+        "They can help people remember events and learn about their community.",
+        "They can help people cook dinner.",
+        "They can help people build a road."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "They can help people remember events and learn about their community.",
+      "sentence": ""
+    },
+    {
+      "id": "s8_q4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "What does “contribute” mean?",
+      "choices": [
+        "Give or do something to help.",
+        "Take something away.",
+        "Forget about something."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Contribute means give or do something to help.",
+      "sentence": ""
+    },
+    {
+      "id": "s8_q5",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "What is the main idea of the story?",
+      "choices": [
+        "Learning about a community can help children understand and appreciate their home.",
+        "Old photographs are always broken.",
+        "Children should stay indoors."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Learning about a community can help children understand and appreciate their home.",
+      "sentence": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "photographs",
+      "meaning": "pictures taken with a camera",
+      "filipino": "Mga litrato",
+      "cebuano": "Mga litrato",
+      "example": "Ivan, Thristan, and Frank saw old photographs in town."
+    },
+    {
+      "word": "contribute",
+      "meaning": "give or do something to help",
+      "filipino": "Mag-ambag",
+      "cebuano": "Motampo",
+      "example": "They said, \"We can contribute.\""
+    },
+    {
+      "word": "discover",
+      "meaning": "find out something new",
+      "filipino": "Matuklasan",
+      "cebuano": "Madiskobre",
+      "example": "They want to discover more."
+    },
+    {
+      "word": "memories",
+      "meaning": "things remembered from the past",
+      "filipino": "Mga alaala",
+      "cebuano": "Mga handumanan",
+      "example": "Many folks shared their memories."
+    },
+    {
+      "word": "tradition",
+      "meaning": "a custom or practice passed from one generation to another",
+      "filipino": "Tradisyon",
+      "cebuano": "Tradisyon",
+      "example": "That is a tradition."
+    }
+  ],
+  "activities": [
+    {
+      "id": "s8_sim_main_idea",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "Choose the main idea.",
+      "choices": [
+        "The children wanted to buy photographs.",
+        "The children learned about their community through photographs and stories.",
+        "The children forgot where they lived."
+      ],
+      "answer": 1,
+      "hint": "Ask what the whole story is mostly about.",
+      "explanation": "The children learned about their community through photographs and stories.",
+      "sentence": ""
+    },
+    {
+      "id": "s8_sim_detail",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who helped write details about the photographs?",
+      "choices": [
+        "Elvin and Jhelibeth",
+        "Ivan and Frank",
+        "Thristan and Frank"
+      ],
+      "answer": 0,
+      "hint": "Reread the part about taking notes.",
+      "explanation": "Elvin and Jhelibeth helped them take notes.",
+      "sentence": ""
+    },
+    {
+      "id": "s8_sim_vocabulary",
+      "type": "complete_sentence",
+      "skill": "vocabulary",
+      "prompt": "Complete the vocabulary sentence.",
+      "sentence": "People can ______ to their community by helping others.",
+      "choices": [
+        "contribute",
+        "discover",
+        "forget"
+      ],
+      "answer": 0,
+      "hint": "Which word means give or do something to help?",
+      "explanation": "Contribute means give or do something to help."
+    },
+    {
+      "id": "s8_sim_conclusion",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What can we conclude about the children’s experience?",
+      "choices": [
+        "They became more interested in learning about their community.",
+        "They became bored and went home.",
+        "They forgot everything they saw."
+      ],
+      "answer": 0,
+      "hint": "Think about what the children said they wanted to do.",
+      "explanation": "They became more interested in learning about their community.",
+      "sentence": ""
+    }
+  ],
+  "game_content": {
+    "treasure_quest": {
+      "title": "The Story Treasure Quest — Find the Clues!",
+      "intro": "Answer each question to open the next treasure chest.",
+      "stops": [
+        {
+          "id": "t1",
+          "place": "the town",
+          "prompt": "What are photographs?",
+          "choices": [
+            "Pictures taken with a camera.",
+            "Old letters.",
+            "Wooden frames."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Photographs are pictures taken with a camera."
+        },
+        {
+          "id": "t2",
+          "place": "the notes",
+          "prompt": "Who helped write down details about the pictures?",
+          "choices": [
+            "Elvin and Jhelibeth",
+            "Ivan and Thristan",
+            "Frank and Elvin"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Elvin and Jhelibeth helped them take notes."
+        },
+        {
+          "id": "t3",
+          "place": "the memories",
+          "prompt": "What does “memories” mean?",
+          "choices": [
+            "Things remembered from the past.",
+            "New photographs.",
+            "Places in town."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Memories are things remembered from the past."
+        },
+        {
+          "id": "t4",
+          "place": "the story",
+          "prompt": "What is the main idea of the story?",
+          "choices": [
+            "The children learned about their community through photographs and discussion.",
+            "The children bought old photographs.",
+            "The children cleaned the whole town."
+          ],
+          "answer": 0,
+          "skill": "main_idea",
+          "explanation": "The children learned about their community through photographs and discussion."
+        },
+        {
+          "id": "t5",
+          "place": "the community",
+          "prompt": "How can children contribute to their community?",
+          "choices": [
+            "They can help others, care for local places, and share useful stories or information.",
+            "They can stay away from their neighbors.",
+            "They can forget about their town."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "They can help others, care for local places, and share useful stories or information."
+        }
+      ]
+    }
+  },
+  "word_help": {
+    "a": "a word we use before one thing",
+    "and": "a word that joins two things",
+    "can": "is able to",
+    "clean": "free from dirt",
+    "contribute": "give or do something to help",
+    "discover": "find out something new",
+    "elvin": "the name of a boy in the story",
+    "felt": "knew in the body or the heart",
+    "folks": "people",
+    "frank": "the name of a boy in the story",
+    "friends": "people you know and like",
+    "glad": "happy",
+    "heard": "listened to sounds",
+    "help": "do something for someone",
+    "helped": "gave help",
+    "home": "the place where a family lives",
+    "in": "inside or within",
+    "is": "a form of the word be",
+    "ivan": "the name of a boy in the story",
+    "jhelibeth": "the name of a girl in the story",
+    "keep": "continue to have or do",
+    "kids": "children",
+    "many": "a large number of",
+    "memories": "things remembered from the past",
+    "more": "a larger amount",
+    "notes": "short written records",
+    "old": "having lived or existed for many years",
+    "our": "belonging to us",
+    "photographs": "pictures taken with a camera",
+    "pictures": "images or photographs",
+    "said": "spoke words",
+    "saw": "used the eyes to see",
+    "shared": "gave part of something to others",
+    "showed": "let someone see",
+    "take": "pick up or hold",
+    "tales": "stories",
+    "that": "the one being talked about",
+    "the": "a word used before a known thing",
+    "their": "belonging to them",
+    "them": "those people or things",
+    "they": "those people",
+    "thristan": "the name of a boy in the story",
+    "to": "towards, or used before a verb",
+    "town": "a place where people live and work",
+    "tradition": "a custom or practice passed from one generation to another",
+    "want": "wish to have or do",
+    "we": "the speaker and others"
+  }
+}

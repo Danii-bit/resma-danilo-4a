@@ -1,0 +1,13 @@
+{
+  "prefers_reduced_motion": true,
+  "identical_frames": true,
+  "diff": {
+    "changed_pixels": 0,
+    "total_pixels": 1316640,
+    "changed_percent": 0.0,
+    "max_delta": 0,
+    "bbox": null
+  },
+  "sha256_a": "9E283125CCD6CF6C2E548EED93641DBC6EDFDCA0AA86AD654FE2CECC84055078",
+  "sha256_b": "9E283125CCD6CF6C2E548EED93641DBC6EDFDCA0AA86AD654FE2CECC84055078"
+}

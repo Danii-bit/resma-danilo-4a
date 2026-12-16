@@ -1,0 +1,30 @@
+{
+  "arrival_toast_seen": true,
+  "celebration_frame_changed_pixels": [
+    3770,
+    3678,
+    4773
+  ],
+  "celebration_motion": [
+    {
+      "changed_pixels": 3770,
+      "total_pixels": 36864,
+      "changed_percent": 10.227,
+      "max_delta": 182
+    },
+    {
+      "changed_pixels": 3678,
+      "total_pixels": 36864,
+      "changed_percent": 9.977,
+      "max_delta": 176
+    },
+    {
+      "changed_pixels": 4773,
+      "total_pixels": 36864,
+      "changed_percent": 12.948,
+      "max_delta": 182
+    }
+  ],
+  "markers_after_celebration": 8,
+  "celebration_animates": true
+}

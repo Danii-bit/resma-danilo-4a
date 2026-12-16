@@ -1,0 +1,4 @@
+[
+  { "scroll": 260 },
+  { "eval": "JSON.stringify([...document.querySelectorAll('flt-semantics')].map(n=>{const b=n.getBoundingClientRect();const t=(n.getAttribute('aria-label')||n.textContent||'').replace(/\\s+/g,' ').trim();return {l:t.slice(0,50),y:Math.round(b.y),h:Math.round(b.height)}}).filter(o=>o.y>60&&o.y<820&&o.h>40&&o.h<120&&o.l&&o.l.length<55))" }
+]

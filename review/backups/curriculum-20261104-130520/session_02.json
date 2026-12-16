@@ -1,0 +1,376 @@
+{
+  "id": 2,
+  "session": 2,
+  "title": "The Helpful Neighbors",
+  "location": "The neighbourhood",
+  "environment": "village",
+  "illustration": "village",
+  "map_note": "Where kindness lives",
+  "map_position": {
+    "x": 0.68,
+    "y": 0.175
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Children help an elderly neighbour carry heavy bags.",
+  "competency": "Identify word meanings, recognize important details, identify the main idea, and draw conclusions from characters' actions.",
+  "competency_chunk": "Identify the meaning of unfamiliar words in a literary text, recognize important details, identify the main idea, and draw a conclusion based on the characters' actions.",
+  "learning_objective": "At the end of the session, Grade 4 learners should be able to identify the meanings of selected words, recognize important details in the story, state its main idea, and explain the lesson about helping others.",
+  "learn_title": "Learn About Helpful Neighbors",
+  "learn_intro": "Help learners understand vocabulary and reading comprehension skills before reading the story.",
+  "learn_body": [
+    "Learners tap each vocabulary card, read the meaning, and connect the word to its illustration."
+  ],
+  "designated_game": "word_search",
+  "pages": [
+    {
+      "illustration": "village",
+      "text": "One morning, Jio saw an elderly neighbor carrying heavy bags."
+    },
+    {
+      "illustration": "village",
+      "text": "He noticed that the neighbor was having difficulty walking. Mark Russel and Laica came to help carry the bags."
+    },
+    {
+      "illustration": "village",
+      "text": "Katelyn opened the gate, while Andrei Juhneil placed the bags on the table."
+    },
+    {
+      "illustration": "village",
+      "text": "The elderly neighbor thanked the children for their kindness. They felt happy because they had helped someone in their community."
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s2_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who noticed the elderly neighbor carrying heavy bags?",
+      "choices": [
+        "Jio",
+        "Katelyn",
+        "Andrei Juhneil"
+      ],
+      "answer": 0,
+      "explanation": "Jio noticed the elderly neighbor carrying heavy bags."
+    },
+    {
+      "id": "s2_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What was the neighbor carrying?",
+      "choices": [
+        "Heavy bags.",
+        "Books",
+        "Flowers"
+      ],
+      "answer": 0,
+      "explanation": "The neighbor was carrying heavy bags."
+    },
+    {
+      "id": "s2_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who helped carry the bags?",
+      "choices": [
+        "Mark Russel and Laica.",
+        "Katelyn and Andrei Juhneil.",
+        "Jio."
+      ],
+      "answer": 0,
+      "explanation": "Mark Russel and Laica came to help carry the bags."
+    },
+    {
+      "id": "s2_q4",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Katelyn do?",
+      "choices": [
+        "She opened the gate.",
+        "She carried the heavy bags.",
+        "She placed the bags on the table."
+      ],
+      "answer": 0,
+      "explanation": "Katelyn opened the gate."
+    },
+    {
+      "id": "s2_q5",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "What is the main idea of the story?",
+      "choices": [
+        "The children helped their elderly neighbor.",
+        "The children went to the market.",
+        "The children played inside the house."
+      ],
+      "answer": 0,
+      "explanation": "The children helped their elderly neighbor. That is what the story is about."
+    },
+    {
+      "id": "s2_q6",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What lesson can we learn from the story?",
+      "choices": [
+        "We should be kind and help others when we can.",
+        "We should keep to ourselves and not talk to anyone.",
+        "We should hurry home before the sun goes down."
+      ],
+      "answer": 0,
+      "explanation": "We should be kind and help others when we can."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "elderly",
+      "meaning": "an older person",
+      "filipino": "matanda",
+      "cebuano": "tigulang",
+      "example": "Jio saw an elderly neighbor carrying heavy bags."
+    },
+    {
+      "word": "kindness",
+      "meaning": "being caring and helpful",
+      "filipino": "kabaitan",
+      "cebuano": "pagkamaayo",
+      "example": "The elderly neighbor thanked the children for their kindness."
+    },
+    {
+      "word": "community",
+      "meaning": "people living in the same area",
+      "filipino": "pamayanan",
+      "cebuano": "komunidad",
+      "example": "They had helped someone in their community."
+    },
+    {
+      "word": "assisted",
+      "meaning": "helped someone",
+      "filipino": "tinulungan",
+      "cebuano": "gitabangan",
+      "example": "Mark Russel and Laica came to help carry the bags."
+    },
+    {
+      "word": "carried",
+      "meaning": "held and moved something",
+      "filipino": "dinala",
+      "cebuano": "gidala",
+      "example": "Jio saw an elderly neighbor carrying heavy bags."
+    }
+  ],
+  "word_help": {
+    "and": "a word that joins two things together",
+    "jio": "the name of a boy in the story",
+    "one": "the number 1",
+    "morning": "the early part of the day",
+    "saw": "used the eyes to see",
+    "an": "a word we use before a sound",
+    "elderly": "an older person",
+    "neighbor": "a person who lives near you",
+    "carrying": "holding and moving something",
+    "heavy": "hard to lift, not light",
+    "bags": "containers you can carry things in",
+    "he": "that boy or man",
+    "noticed": "saw and understood",
+    "that": "the one we are talking about",
+    "was": "is in the past",
+    "having": "having",
+    "difficulty": "finding something hard",
+    "walking": "moving on foot",
+    "mark": "the name of a boy in the story",
+    "russel": "the second name of Mark",
+    "laica": "the name of a girl in the story",
+    "came": "moved towards",
+    "to": "towards",
+    "help": "to do something for someone else",
+    "carry": "to hold and move something",
+    "katelyn": "the name of a girl in the story",
+    "opened": "moved something so it was no longer shut",
+    "the": "a word we use before a thing we know",
+    "gate": "a door that keeps a place closed",
+    "while": "at the same time as",
+    "andrei": "the name of a boy in the story",
+    "juhneil": "the second name of Andrei",
+    "placed": "put down carefully",
+    "on": "touching the surface of something",
+    "table": "a flat piece of furniture with legs",
+    "children": "young people",
+    "thanked": "said thank you",
+    "for": "because of",
+    "their": "belonging to them",
+    "kindness": "being caring and helpful",
+    "they": "those people",
+    "felt": "knew in the body or the heart",
+    "happy": "feeling glad",
+    "because": "the reason why",
+    "had": "did or kept something in the past",
+    "helped": "gave help",
+    "someone": "a person we do not name",
+    "in": "inside or within",
+    "community": "people living in the same area"
+  },
+  "activities": [
+    {
+      "id": "s2_sim_elderly",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Choose the meaning of elderly.",
+      "choices": [
+        "A young child",
+        "An older person",
+        "A school building"
+      ],
+      "answer": 1,
+      "hint": "Look at the Word Help card for elderly.",
+      "explanation": "Elderly means an older person."
+    },
+    {
+      "id": "s2_sim_bags",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Complete the sentence: Jio saw his neighbor carrying heavy _____.",
+      "choices": [
+        "bags",
+        "books",
+        "flowers"
+      ],
+      "answer": 0,
+      "hint": "What was heavy in the story?",
+      "explanation": "The neighbour was carrying heavy bags."
+    },
+    {
+      "id": "s2_sim_gate",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who opened the gate?",
+      "choices": [
+        "Laica",
+        "Katelyn",
+        "Jio"
+      ],
+      "answer": 1,
+      "hint": "Reread the part about the gate.",
+      "explanation": "Katelyn opened the gate."
+    },
+    {
+      "id": "s2_sim_main_idea",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "Choose the best main idea.",
+      "choices": [
+        "The children helped their elderly neighbor.",
+        "The children went to the market.",
+        "The children played inside the house."
+      ],
+      "answer": 0,
+      "hint": "What did the children do in the story?",
+      "explanation": "The children helped their elderly neighbour. That is what the whole story is about."
+    },
+    {
+      "id": "s2_sim_conclusion",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What can you conclude about the children?",
+      "choices": [
+        "They are helpful.",
+        "They are careless.",
+        "They do not care about others."
+      ],
+      "answer": 0,
+      "hint": "What did the children actually do?",
+      "explanation": "They are helpful, because they helped the neighbour carry the bags."
+    }
+  ],
+  "game_content": {
+    "word_search": {
+      "title": "Word Search - Find the Helpful Words!",
+      "intro": "Find each target word in the letter grid, then answer the story questions.",
+      "grid_size": 10,
+      "words": [
+        {
+          "word": "KINDNESS",
+          "meaning": "being caring and helpful"
+        },
+        {
+          "word": "ELDERLY",
+          "meaning": "an older person"
+        },
+        {
+          "word": "COMMUNITY",
+          "meaning": "people living in the same area"
+        },
+        {
+          "word": "ASSISTED",
+          "meaning": "helped someone"
+        },
+        {
+          "word": "CARRIED",
+          "meaning": "held and moved something"
+        }
+      ],
+      "questions": [
+        {
+          "id": "s2_game_q1",
+          "prompt": "Who noticed the elderly neighbor?",
+          "choices": [
+            "Jio",
+            "Katelyn",
+            "Andrei Juhneil"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Jio noticed the elderly neighbour carrying heavy bags."
+        },
+        {
+          "id": "s2_game_q2",
+          "prompt": "What does kindness mean?",
+          "choices": [
+            "Being careless",
+            "Being caring and helpful",
+            "Leaving a task unfinished"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "explanation": "Kindness means being caring and helpful."
+        },
+        {
+          "id": "s2_game_q3",
+          "prompt": "What did Mark Russel and Laica do?",
+          "choices": [
+            "They opened the gate.",
+            "They placed the bags on the table.",
+            "They helped carry the bags."
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "explanation": "Mark Russel and Laica helped carry the bags."
+        },
+        {
+          "id": "s2_game_q4",
+          "prompt": "What is the main idea of the story?",
+          "choices": [
+            "The children helped their elderly neighbor.",
+            "The children went to the market.",
+            "The children played inside the house."
+          ],
+          "answer": 0,
+          "skill": "main_idea",
+          "explanation": "The children helped their elderly neighbour, and that is what the story is about."
+        },
+        {
+          "id": "s2_game_q5",
+          "prompt": "What lesson does the story teach?",
+          "choices": [
+            "We should help others and show kindness.",
+            "Heavy bags are easy to carry alone.",
+            "We should not speak to our neighbours."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "The story teaches us to help others and show kindness."
+        }
+      ]
+    }
+  }
+}

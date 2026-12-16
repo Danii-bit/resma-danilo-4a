@@ -1,0 +1,29 @@
+{
+    "id":  7,
+    "title":  "The Old Bell of the Village",
+    "location":  "The Village Square",
+    "environment":  "village",
+    "illustration":  "village",
+    "map_note":  "Where the bell calls",
+    "map_position":  {
+                         "x":  0.33,
+                         "y":  0.8
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "The village bell rings only on important days. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "village",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of The Old Bell of the Village will be placed here when the client supplies the localized legend material for The Village Square."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}

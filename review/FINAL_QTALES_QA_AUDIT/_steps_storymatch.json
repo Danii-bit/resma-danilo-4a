@@ -1,0 +1,16 @@
+[
+  { "tap": "The vendors called out their goods." },
+  { "tap": "The sellers announced what they were selling." },
+  { "wait": 600 },
+  { "tap": "Maria carried the basket carefully." },
+  { "tap": "She was being careful with the food." },
+  { "wait": 600 },
+  { "tap": "Maria counted the coins in her small purse." },
+  { "tap": "She wanted to know how much money she had before she bought the food." },
+  { "wait": 600 },
+  { "tap": "The river kept whispering." },
+  { "tap": "It was reminding the village to work together." },
+  { "wait": 1500 },
+  { "shot": "qa_53_story_match_done" },
+  { "dump": true }
+]

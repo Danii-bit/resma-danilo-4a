@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- gold star -->
+    <path
+        android:fillColor="#E9C46A"
+        android:pathData="M54,26 L58.6,38.6 L72,39.2 L61.6,47.9 L65,60.8 L54,53.4 L43,60.8 L46.4,47.9 L36,39.2 L49.4,38.6 Z" />
+
+    <!-- open book: two pages -->
+    <path
+        android:fillColor="#FFF6E5"
+        android:pathData="M26,62 C36,58 46,58 54,62 L54,80 C46,76 36,76 26,80 Z" />
+    <path
+        android:fillColor="#F1E3C6"
+        android:pathData="M82,62 C72,58 62,58 54,62 L54,80 C62,76 72,76 82,80 Z" />
+    <!-- spine -->
+    <path
+        android:fillColor="#E0CFA8"
+        android:pathData="M53,62 L55,62 L55,80 L53,80 Z" />
+</vector>

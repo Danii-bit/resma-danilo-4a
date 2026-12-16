@@ -1,0 +1,799 @@
+{
+  "id": 9,
+  "title": "The Whispering River",
+  "location": "The Riverbank",
+  "environment": "river",
+  "illustration": "river",
+  "map_note": "The old river story",
+  "map_position": {
+    "x": 0.68,
+    "y": 0.055
+  },
+  "is_placeholder": false,
+  "placeholder_note": "",
+  "content_ready": true,
+  "required_score": 0.8,
+  "description": "An extra practice story: Maria and her mother go to the river market, and the river reminds the village to work together.",
+  "pages": [
+    {
+      "illustration": "river",
+      "text": "Every place has a story, and our river has one too. Early in the morning the water made a soft sound, like it was whispering to the people of the village. The old folks said the river was telling us that the harvest would be a good one this year."
+    },
+    {
+      "illustration": "river",
+      "text": "On market day, Maria and her mother walked down to the river market. The vendors called out their goods in a friendly way. Maria counted the coins in her small purse and tried to remember everything her mother had asked her to buy."
+    },
+    {
+      "illustration": "marketplace",
+      "text": "They filled their basket with vegetables, fruits, and fresh fish from the river. Maria carried the basket carefully because she did not want to drop the food. When they had finished, Maria thanked the vendors for helping their community."
+    },
+    {
+      "illustration": "river",
+      "text": "On the way home, Maria looked at the river again. It was still whispering. Now she understood why. The river was reminding the village to work together. A story, she thought, is something people keep together for a long time."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "whispering",
+      "meaning": "speaking very softly, like a quiet secret",
+      "example": "The river was whispering to the village."
+    },
+    {
+      "word": "harvest",
+      "meaning": "the crops that are collected from a farm",
+      "example": "The harvest was good this year."
+    },
+    {
+      "word": "village",
+      "meaning": "a small group of homes, like a small town",
+      "example": "People of the village shared food."
+    },
+    {
+      "word": "market",
+      "meaning": "a place where people buy and sell food and goods",
+      "example": "They walked to the river market."
+    },
+    {
+      "word": "vendors",
+      "meaning": "people who sell things at a market",
+      "example": "The vendors called out their goods."
+    },
+    {
+      "word": "coins",
+      "meaning": "round pieces of money",
+      "example": "Maria counted the coins in her purse."
+    },
+    {
+      "word": "basket",
+      "meaning": "a container made to carry food or things",
+      "example": "The basket was full of vegetables."
+    },
+    {
+      "word": "carefully",
+      "meaning": "slowly and with attention, so nothing is lost or broken",
+      "example": "She carried the basket carefully."
+    },
+    {
+      "word": "community",
+      "meaning": "all the people who live and work together in one place",
+      "example": "The vendors helped their community."
+    },
+    {
+      "word": "reminding",
+      "meaning": "helps you remember something",
+      "example": "The river was reminding us to work together."
+    },
+    {
+      "word": "together",
+      "meaning": "with other people, as a group",
+      "example": "The village worked together."
+    }
+  ],
+  "word_help": {
+    "a": "used before one thing or person. (a river, a story)",
+    "again": "one more time. (Maria looked at the river again.)",
+    "and": "used to join two things together. (river and village)",
+    "asked": "told someone what you want to know; said a question",
+    "at": "shows where or when something is. (at the market)",
+    "be": "to happen or to exist. (It will be a good year.)",
+    "because": "gives the reason for something. (She smiled because she was happy.)",
+    "buy": "to get something by giving money for it",
+    "called": "said something in a loud voice to get attention. (The vendors called out.)",
+    "carried": "held something and took it from one place to another",
+    "counted": "said numbers in order to find out how many there are",
+    "day": "the time from morning to night, when the sun is up",
+    "did": "the past form of 'do'. It shows something happened. (She did her work.)",
+    "down": "from a higher place to a lower place. (walked down to the river)",
+    "drop": "to let something fall by accident",
+    "early": "near the start of the day, or before the usual time. (early in the morning)",
+    "every": "each one; all of them. (every place, every day)",
+    "everything": "all the things. (She remembered everything.)",
+    "filled": "put things in something until it is full",
+    "finished": "came to the end of doing something",
+    "fish": "an animal that lives in water and swims",
+    "folks": "people. (The old folks are the older people.)",
+    "food": "what people and animals eat",
+    "for": "shows who gets something or why it is done. (fish for the family)",
+    "fresh": "new and not old; just caught, picked, or made. (fresh fish)",
+    "friendly": "kind and nice to other people. (a friendly way)",
+    "from": "shows where something starts or comes from. (fish from the river)",
+    "fruits": "sweet foods that grow on trees or plants, like mangoes",
+    "good": "nice, fine, or the way it should be. (a good harvest)",
+    "goods": "things that are made or grown to be sold. (The vendors sell goods.)",
+    "had": "the past form of 'have'. (they had finished)",
+    "has": "shows something belongs to someone or is true. (Every place has a story.)",
+    "helping": "doing something that makes things easier for someone",
+    "her": "belongs to a girl or woman, or points to her. (her mother, her basket)",
+    "home": "the place where a person lives. (the way home)",
+    "in": "inside something, or a time when something happens. (in the morning)",
+    "is": "tells you that something is true now. (The river is long.)",
+    "it": "points to one thing you are talking about. (It was whispering.)",
+    "keep": "to have something and not let it go away. (keep a story)",
+    "like": "the same as something else; similar. (like a soft sound)",
+    "long": "big from end to end, or much time. (a long time)",
+    "looked": "used your eyes to see something. (She looked at the river.)",
+    "made": "created or did something. (The water made a soft sound.)",
+    "maria": "a girl's name. Maria is the child in this story who walks to the river market with her mother.",
+    "morning": "the early part of the day, before noon",
+    "mother": "the woman who takes care of a child; a parent",
+    "not": "used to say 'no' to something. (did not want)",
+    "now": "at this time, at this moment",
+    "of": "shows what something belongs to or is part of. (the people of the village)",
+    "old": "having lived a long time, or not new. (the old folks)",
+    "on": "on top of something, or a certain day. (On market day)",
+    "one": "the number 1, or a single thing. (one too)",
+    "our": "belongs to us. (our river)",
+    "out": "away from inside. (The vendors called out.)",
+    "people": "more than one person; human beings",
+    "place": "a spot or area somewhere. (Every place has a story.)",
+    "purse": "a small bag where you keep money",
+    "remember": "to keep something in your mind and think of it later",
+    "river": "a long, flowing water that moves across the land",
+    "said": "told something with words. (The old folks said...)",
+    "she": "points to a girl or woman you are talking about. (She carried the basket.)",
+    "small": "not big; little. (a small purse)",
+    "soft": "quiet and gentle, not loud. (a soft sound)",
+    "something": "a thing you talk about without naming it. (something people keep)",
+    "sound": "what you hear with your ears. (a soft sound)",
+    "still": "continuing until now. (It was still whispering.)",
+    "story": "words that tell what happened, real or made up. (The river has a story.)",
+    "telling": "saying something to someone with words. (The river was telling us...)",
+    "thanked": "said 'thank you' to someone. (Maria thanked the vendors.)",
+    "that": "points to something, or tells which one. (the sound that she heard)",
+    "the": "points to one special thing you both know. (the river)",
+    "their": "belongs to them. (their basket)",
+    "they": "points to more than one person or thing. (They filled the basket.)",
+    "this": "points to something close, or now. (this year)",
+    "thought": "what you say inside your mind; the past form of 'think'. (she thought)",
+    "time": "minutes, hours, days, and years; how long something takes. (a long time)",
+    "to": "shows where something goes or what you do. (walked to the river)",
+    "too": "also; as well. (our river has one too)",
+    "tried": "made an effort to do something. (She tried to remember.)",
+    "understood": "knew what something meant. (She understood why.)",
+    "us": "points to me and the people with me. (telling us)",
+    "vegetables": "plants that people grow and eat, like carrots and squash",
+    "walked": "moved on your feet, step by step",
+    "want": "to wish for something. (She did not want to drop the food.)",
+    "was": "the past form of 'is'. (The river was whispering.)",
+    "water": "the clear liquid in rivers, rain, and seas that people drink",
+    "way": "a road or path; or how you do something. (the way home)",
+    "when": "at the time that something happens. (When they had finished, they walked home.)",
+    "why": "asks for the reason. (She understood why.)",
+    "with": "together with someone or something. (with vegetables)",
+    "work": "to do a job or a task. (work together)",
+    "would": "tells what was going to happen next in a past story. (it would be a good one)",
+    "year": "twelve months together, like from January to December"
+  },
+  "activities": [
+    {
+      "id": "s1_main_idea",
+      "type": "main_idea",
+      "skill": "main_idea",
+      "prompt": "What is this story mainly about?",
+      "choices": [
+        "A trip to the river market, and a river that reminds the village to work together.",
+        "A boat race that nobody in the village was allowed to watch.",
+        "An argument between Maria and the vendors at the market."
+      ],
+      "answer": 0,
+      "explanation": "That is correct. The story follows Maria through a market day and ends with her understanding that the river is reminding the village to work together.",
+      "hint": "Look at the first and the last page. What is the same idea in both?"
+    },
+    {
+      "id": "s1_detail",
+      "type": "detail",
+      "skill": "detail",
+      "prompt": "What did Maria and her mother buy at the market?",
+      "choices": [
+        "Toys and new clothes",
+        "Vegetables, fruits, and fresh fish",
+        "Books for school"
+      ],
+      "answer": 1,
+      "explanation": "That is correct. Page 3 says they filled their basket with vegetables, fruits, and fresh fish from the river.",
+      "hint": "Find the page that talks about filling the basket."
+    },
+    {
+      "id": "s1_order",
+      "type": "ordering",
+      "skill": "ordering",
+      "prompt": "Put the three events in the correct order.",
+      "items": [
+        "Maria and her mother walked down to the river market.",
+        "They filled the basket with food from the vendors.",
+        "Maria thanked the vendors for helping their community."
+      ],
+      "explanation": "That is the right order. They walked to the market first, then they bought the food, and last Maria thanked the vendors.",
+      "hint": "Which thing happens before you can buy food?"
+    },
+    {
+      "id": "s1_sentence",
+      "type": "sentence_meaning",
+      "skill": "sentence_meaning",
+      "sentence": "Maria thanked the vendors for helping their community.",
+      "prompt": "What is this sentence telling us?",
+      "choices": [
+        "Maria was angry at the vendors.",
+        "Maria appreciated the vendors' help.",
+        "Maria wanted to become a vendor herself."
+      ],
+      "answer": 1,
+      "explanation": "That is correct. Maria thanked the vendors because she appreciated what they did for the community. When we thank someone, it means we are glad for what they did.",
+      "hint": "What do we usually feel and say when someone helps us?"
+    },
+    {
+      "id": "s1_detective",
+      "type": "inference",
+      "skill": "inference",
+      "prompt": "What can we understand from the story?",
+      "choices": [
+        "The river only makes noise and does not mean anything.",
+        "The village likes to keep old sayings and ideas alive.",
+        "Maria never wanted to visit the market again."
+      ],
+      "answer": 1,
+      "explanation": "That is correct. The last page says a story is something people keep together for a long time, so this village values its old sayings.",
+      "hint": "The text says a story is something people keep together. What does that show us about the village?"
+    }
+  ],
+  "characters": [
+    {
+      "id": "maria",
+      "name": "Maria"
+    },
+    {
+      "id": "mother",
+      "name": "Maria's mother"
+    }
+  ],
+  "locations": [
+    {
+      "id": "home",
+      "name": "Home",
+      "env": "village"
+    },
+    {
+      "id": "market",
+      "name": "Market",
+      "env": "marketplace"
+    },
+    {
+      "id": "river",
+      "name": "River",
+      "env": "river"
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "env": "river"
+    },
+    {
+      "id": "village",
+      "name": "Village",
+      "env": "village"
+    }
+  ],
+  "objects": [
+    {
+      "id": "coins",
+      "name": "Coins",
+      "scene": "marketplace",
+      "desc": "The round money Maria checked before she bought the food."
+    },
+    {
+      "id": "basket",
+      "name": "Basket",
+      "scene": "marketplace",
+      "desc": "What Maria used to carry the vegetables home."
+    },
+    {
+      "id": "vegetables",
+      "name": "Vegetables",
+      "scene": "marketplace",
+      "desc": "The food Maria and her mother filled the basket with."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "scene": "marketplace",
+      "desc": "The fresh food the vendors brought down from the river."
+    },
+    {
+      "id": "vendors",
+      "name": "Vendors",
+      "scene": "marketplace",
+      "desc": "The people Maria thanked for helping their community."
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "scene": "marketplace",
+      "desc": "Where Maria and her mother went after the shopping was finished."
+    },
+    {
+      "id": "tree",
+      "name": "Tree",
+      "scene": "marketplace",
+      "desc": "The old tree that stands beside the road down to the market."
+    },
+    {
+      "id": "sign",
+      "name": "Sign",
+      "scene": "marketplace",
+      "desc": "The board that tells travellers the market is this way."
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "seq": 1,
+      "text": "Maria and her mother left the house."
+    },
+    {
+      "id": "e2",
+      "seq": 2,
+      "text": "They walked down to the river market."
+    },
+    {
+      "id": "e3",
+      "seq": 3,
+      "text": "Maria counted the coins in her small purse."
+    },
+    {
+      "id": "e4",
+      "seq": 4,
+      "text": "They filled the basket with vegetables, fruits and fresh fish."
+    },
+    {
+      "id": "e5",
+      "seq": 5,
+      "text": "Maria thanked the vendors for helping their community."
+    },
+    {
+      "id": "e6",
+      "seq": 6,
+      "text": "They walked back home while the river kept whispering."
+    }
+  ],
+  "causes": [
+    {
+      "id": "c1",
+      "cause": "Maria counted the coins in her small purse.",
+      "effect": "She wanted to know how much money she had before she bought the food."
+    },
+    {
+      "id": "c2",
+      "cause": "Maria carried the basket carefully.",
+      "effect": "She did not want to drop the food her mother had asked her to buy."
+    },
+    {
+      "id": "c3",
+      "cause": "The river kept whispering all day.",
+      "effect": "It was reminding the village to work together."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "The vendors called out their goods.",
+      "meaning": "The sellers announced what they were selling."
+    },
+    {
+      "id": "s2",
+      "text": "The river was reminding the village to work together.",
+      "meaning": "The river wanted the people to help each other."
+    },
+    {
+      "id": "s3",
+      "text": "Maria carried the basket carefully.",
+      "meaning": "She was being careful with the food."
+    }
+  ],
+  "sequence": [
+    "home",
+    "market",
+    "river",
+    "home"
+  ],
+  "game_content": {
+    "story_match": [
+      {
+        "mode": "sentence_meaning",
+        "skill": "sentence_meaning",
+        "a": "The vendors called out their goods.",
+        "b": "The sellers announced what they were selling.",
+        "explain": "Calling out goods is announcing what you are selling, so these two mean the same thing.",
+        "hint": "Think about what the sellers were doing with their voices."
+      },
+      {
+        "mode": "sentence_meaning",
+        "skill": "sentence_meaning",
+        "a": "Maria carried the basket carefully.",
+        "b": "She was being careful with the food.",
+        "explain": "This sentence is about how carefully Maria held the food.",
+        "hint": "Think about what happened to the food she was carrying."
+      },
+      {
+        "mode": "cause_effect",
+        "skill": "inference",
+        "a": "Maria counted the coins in her small purse.",
+        "b": "She wanted to know how much money she had before she bought the food.",
+        "explain": "She counted the coins because she needed to know how much money she had.",
+        "hint": "Which one happened first?"
+      },
+      {
+        "mode": "sentence_meaning",
+        "skill": "sentence_meaning",
+        "a": "The river kept whispering.",
+        "b": "It was reminding the village to work together.",
+        "explain": "The whispering was not just noise. At the end, Maria understood it was a reminder.",
+        "hint": "Read the last page again - what did Maria finally understand?"
+      }
+    ],
+    "reading_hunt": [
+      {
+        "scene": "marketplace",
+        "skill": "detail",
+        "clue": "Find what Maria used to carry the vegetables home.",
+        "target": "Basket",
+        "distractors": [
+          "Coins",
+          "Fish",
+          "House",
+          "Tree"
+        ],
+        "explain": "They filled the basket with vegetables, fruits and fresh fish, so the basket is what carried them.",
+        "hint": "Think about what held the vegetables on the way home."
+      },
+      {
+        "scene": "marketplace",
+        "skill": "inference",
+        "clue": "Maria checked these before she bought the food, to be sure she had enough money.",
+        "target": "Coins",
+        "distractors": [
+          "Basket",
+          "Vegetables",
+          "Sign",
+          "Vendors"
+        ],
+        "explain": "She counted the coins in her small purse before buying anything.",
+        "hint": "Think about what Maria used to pay with."
+      },
+      {
+        "scene": "marketplace",
+        "skill": "detail",
+        "clue": "Find the fresh food the vendors brought down from the river.",
+        "target": "Fish",
+        "distractors": [
+          "Coins",
+          "Basket",
+          "House",
+          "Tree"
+        ],
+        "explain": "The basket held vegetables, fruits and fresh fish from the river.",
+        "hint": "One thing in the basket came out of the water."
+      },
+      {
+        "scene": "marketplace",
+        "skill": "detail",
+        "clue": "Find the people Maria thanked at the end of her shopping.",
+        "target": "Vendors",
+        "distractors": [
+          "Coins",
+          "Basket",
+          "House",
+          "Tree"
+        ],
+        "explain": "Maria thanked the vendors for helping their community.",
+        "hint": "Who was selling the goods in the story?"
+      }
+    ],
+    "word_quest": [
+      {
+        "mode": "meaning",
+        "skill": "vocabulary",
+        "size": 6,
+        "clue": "A place where people buy and sell food and goods.",
+        "answer": "market",
+        "options": [
+          "vendors",
+          "coins",
+          "basket",
+          "village"
+        ],
+        "explain": "Market means a place where people buy and sell things.",
+        "hint": "Where did Maria and her mother walk on market day?"
+      },
+      {
+        "mode": "meaning",
+        "skill": "vocabulary",
+        "size": 7,
+        "clue": "People who sell things at a market.",
+        "answer": "vendors",
+        "options": [
+          "market",
+          "coins",
+          "basket",
+          "harvest"
+        ],
+        "explain": "Vendors are the people who sell things at a market.",
+        "hint": "Who called out their goods?"
+      },
+      {
+        "mode": "meaning",
+        "skill": "vocabulary",
+        "size": 5,
+        "clue": "Round pieces of money.",
+        "answer": "coins",
+        "options": [
+          "market",
+          "basket",
+          "vendors",
+          "village"
+        ],
+        "explain": "Coins are round pieces of money, and Maria counted hers in her purse.",
+        "hint": "What did Maria count before she bought the food?"
+      },
+      {
+        "mode": "context",
+        "skill": "sentence_meaning",
+        "size": 7,
+        "clue": "Maria counted the ______ in her small purse.",
+        "answer": "coins",
+        "options": [
+          "market",
+          "vendors",
+          "basket",
+          "village"
+        ],
+        "explain": "The story says Maria counted the coins in her small purse.",
+        "hint": "What did she count in her purse?"
+      }
+    ],
+    "build_story": [
+      {
+        "level": 2,
+        "skill": "sentence_meaning",
+        "words": [
+          "Maria",
+          "went",
+          "to",
+          "the",
+          "market",
+          "with",
+          "her",
+          "mother"
+        ],
+        "sentence": "Maria went to the market with her mother.",
+        "explain": "This sentence is straight from page two of the story.",
+        "hint": "Who is doing the action? Put that person first.",
+        "question": "What happened?",
+        "choices": [
+          "Maria went shopping with her mother.",
+          "Maria stayed home alone.",
+          "Maria went to school."
+        ],
+        "correct": 0
+      },
+      {
+        "level": 3,
+        "skill": "sentence_meaning",
+        "words": [
+          "The",
+          "river",
+          "was",
+          "reminding",
+          "the",
+          "village",
+          "to",
+          "work",
+          "together"
+        ],
+        "sentence": "The river was reminding the village to work together.",
+        "explain": "This is the idea Maria finally understood on her way home.",
+        "hint": "Who was reminding the village? Start with the one doing it.",
+        "question": "What did the river want the village to do?",
+        "choices": [
+          "Work together.",
+          "Leave the village.",
+          "Stop talking."
+        ],
+        "correct": 0
+      },
+      {
+        "level": 3,
+        "skill": "sentence_meaning",
+        "words": [
+          "They",
+          "filled",
+          "the",
+          "basket",
+          "with",
+          "vegetables",
+          "and",
+          "fresh",
+          "fish"
+        ],
+        "sentence": "They filled the basket with vegetables and fresh fish.",
+        "explain": "This sentence describes what went into the basket.",
+        "hint": "Who filled it? Start with that word.",
+        "question": "What did they put in the basket?",
+        "choices": [
+          "Vegetables and fresh fish.",
+          "Stones from the river.",
+          "Coins from her purse."
+        ],
+        "correct": 0
+      }
+    ],
+    "adventure_maze": [
+      {
+        "mode": "sequence",
+        "skill": "ordering",
+        "scene": "marketplace",
+        "instruction": "First walk to the market to buy the food. After you have the vegetables, walk on toward the river.",
+        "route": [
+          "market",
+          "river"
+        ],
+        "distractors": [
+          "home",
+          "village"
+        ],
+        "explain": "The instruction tells you the order: the market first, then the river.",
+        "hint": "Read the instruction again. Which place is named first?"
+      },
+      {
+        "mode": "inference",
+        "skill": "inference",
+        "scene": "village",
+        "instruction": "The river keeps telling the village that the harvest will be good, and reminding them to work together. Because the whole village needs that harvest, walk to the village first. Then walk on toward home.",
+        "route": [
+          "village",
+          "home"
+        ],
+        "distractors": [
+          "market",
+          "river"
+        ],
+        "explain": "The story says the river is reminding the village to work together for a good harvest. So the village is where they must go first, and Maria walks home afterwards.",
+        "hint": "Which place is the river talking to?"
+      }
+    ],
+    "story_path": [
+      {
+        "situation": "Maria counted the coins in her small purse before she bought anything. Why do you think she did that?",
+        "choices": [
+          "She wanted to know how much money she had",
+          "She was looking for the river",
+          "She wanted to sell her basket"
+        ],
+        "correct": 0,
+        "scene": "market",
+        "skill": "inference",
+        "explain": "She needed to know she had enough money before she bought the food.",
+        "hint": "Think about what you do before you pay for something."
+      },
+      {
+        "situation": "Maria carried the basket carefully the whole way home. What does that tell us about Maria?",
+        "choices": [
+          "She did not want to drop the food her mother asked her to buy",
+          "She was afraid of the vendors",
+          "She was looking for the river"
+        ],
+        "correct": 0,
+        "scene": "river",
+        "skill": "inference",
+        "explain": "Carrying it carefully shows she was being responsible with the food.",
+        "hint": "How do you carry something fragile?"
+      },
+      {
+        "situation": "The river kept whispering all day. What was the river reminding the village to do?",
+        "choices": [
+          "Work together",
+          "Leave the village",
+          "Stop talking"
+        ],
+        "correct": 0,
+        "scene": "river",
+        "skill": "inference",
+        "explain": "The river was reminding the village to work together.",
+        "hint": "The story tells you exactly what the whispering meant."
+      }
+    ],
+    "clue_collector": [
+      {
+        "clues": [
+          "A small purse with a few coins inside.",
+          "Coins that Maria counted carefully.",
+          "A basket Maria carried carefully."
+        ],
+        "question": "What was Maria doing with the coins and the basket?",
+        "choices": [
+          "Buying food for the family",
+          "Selling the basket",
+          "Finding the river"
+        ],
+        "correct": 0,
+        "scene": "market",
+        "skill": "detail",
+        "explain": "The coins paid for the food that went in the basket.",
+        "hint": "Read every clue and ask what they have in common."
+      },
+      {
+        "clues": [
+          "Vendors who called out their goods.",
+          "Food that was bought and carried home.",
+          "A mother who asked Maria to buy the food."
+        ],
+        "question": "Who were Maria and her mother meeting at the river market?",
+        "choices": [
+          "The sellers of the food",
+          "The villagers at home",
+          "The river itself"
+        ],
+        "correct": 0,
+        "scene": "market",
+        "skill": "detail",
+        "explain": "They came to the market to buy food from the vendors.",
+        "hint": "The clues all point to one place and one group of people."
+      }
+    ],
+    "story_maker": [
+      {
+        "title": "Build Maria's market day",
+        "beats": [
+          "Maria and her mother left the house.",
+          "They walked down to the river market.",
+          "Maria counted the coins in her small purse.",
+          "They filled the basket with vegetables, fruits and fresh fish.",
+          "Maria thanked the vendors for helping their community."
+        ],
+        "order": 5,
+        "scene": "market",
+        "skill": "ordering",
+        "explain": "That is the order Maria's market day really happened in.",
+        "hint": "Start with the moment they leave the house."
+      },
+      {
+        "title": "Build the journey home",
+        "beats": [
+          "They filled the basket with vegetables, fruits and fresh fish.",
+          "Maria thanked the vendors for helping their community.",
+          "They walked back home while the river kept whispering."
+        ],
+        "order": 3,
+        "scene": "river",
+        "skill": "ordering",
+        "explain": "That is the order the walk home really happened in.",
+        "hint": "Fill the basket first, then thank the vendors, then walk home."
+      }
+    ]
+  },
+  "session": 0,
+  "always_unlocked": true,
+  "content_status": "ready",
+  "designated_game": "story_match",
+  "learn_title": "Extra practice story",
+  "learn_intro": "This story is not one of the eight sessions. It is here for extra reading practice."
+}

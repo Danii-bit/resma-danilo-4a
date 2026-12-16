@@ -1,0 +1,36 @@
+{
+  "id": 5,
+  "session": 5,
+  "title": "Our School Garden",
+  "location": "The school garden",
+  "environment": "garden",
+  "illustration": "garden",
+  "map_note": "Where words grow",
+  "map_position": {
+    "x": 0.32,
+    "y": 0.55
+  },
+  "is_placeholder": true,
+  "content_ready": false,
+  "content_status": "awaiting_source",
+  "content_note": "The story passage, the 5 comprehension questions and their answer key for this session have not been supplied yet. The session is registered and its PLAY game is built, and it will open as soon as the source material arrives.",
+  "required_score": 0.8,
+  "description": "The session flow for this story is ready. Its own text is still on the way.",
+  "competency": "Identify the main idea and key details; sequence actions; understand vocabulary about a school experience.",
+  "learn_title": "Learn About Our School Garden",
+  "learn_intro": "Read about the school garden, and learn the words that describe it.",
+  "learn_body": [],
+  "designated_game": "word_garden",
+  "expected_question_count": 5,
+  "expected_simulate": [
+    "Put the garden steps in order.",
+    "Match the vocabulary word.",
+    "Find the supporting detail."
+  ],
+  "explore_questions": [],
+  "pages": [],
+  "vocabulary": [],
+  "word_help": {},
+  "activities": [],
+  "game_content": {}
+}

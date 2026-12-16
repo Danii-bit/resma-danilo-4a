@@ -1,0 +1,6 @@
+[
+  { "tapxy": "195,571" },
+  { "wait": 1200 },
+  { "shot": "qa_33_game_round1_next" },
+  { "dump": true }
+]

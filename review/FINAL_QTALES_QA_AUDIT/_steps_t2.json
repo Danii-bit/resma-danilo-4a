@@ -1,0 +1,6 @@
+[
+  { "tap": "Continue" },
+  { "wait": 1500 },
+  { "shot": "qa_22_task2" },
+  { "dump": true }
+]

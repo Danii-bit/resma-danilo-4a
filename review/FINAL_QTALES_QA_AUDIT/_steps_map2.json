@@ -1,0 +1,8 @@
+[
+  { "scroll": 600 },
+  { "shot": "qa_38_result_bottom" },
+  { "tap": "Back to the Map" },
+  { "wait": 2500 },
+  { "shot": "qa_39_map_unlocked" },
+  { "dump": true }
+]

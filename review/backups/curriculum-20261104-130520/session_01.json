@@ -1,0 +1,440 @@
+{
+  "id": 1,
+  "session": 1,
+  "title": "A Loving Family",
+  "location": "The family home",
+  "environment": "house",
+  "illustration": "house",
+  "map_note": "Where helping begins",
+  "map_position": {
+    "x": 0.32,
+    "y": 0.055
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "A family cleans its home together, and every task matters.",
+  "competency": "Identify the main idea and key details; understand words through context and multilingual support; explain how events support the main idea.",
+  "competency_chunk": "Identifying the main idea and key details in a short literary text, understanding unfamiliar words through context and multilingual vocabulary support, and explaining how story events support the main idea.",
+  "learning_objective": "At the end of the session, learners will be able to identify the main idea of the story, recognize at least three supporting details, explain at least five target vocabulary words using the Word Help feature, and complete the main game in Individual or Partner Mode.",
+  "learn_title": "The Main Idea and Key Details",
+  "learn_intro": "The main idea is what a story is mostly about. Key details are important pieces of information that help explain the main idea.",
+  "learn_body": [
+    "For example, if a story describes family members cleaning, arranging things, and watering plants together, the main idea may be that family members help one another."
+  ],
+  "designated_game": "main_idea_board",
+  "pages": [
+    {
+      "illustration": "house",
+      "text": "Eric and Jessie Jr. helped their mother clean their home. Maria Gleen arranged the plates on the table."
+    },
+    {
+      "illustration": "house",
+      "text": "Trexie swept the floor, while Jheffe Love watered the plants outside."
+    },
+    {
+      "illustration": "house",
+      "text": "Everyone completed a different task."
+    },
+    {
+      "illustration": "house",
+      "text": "After cleaning, they looked at their tidy home and felt happy because they had worked together."
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s1_q1",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "What is the story mainly about?",
+      "choices": [
+        "The family bought a new house.",
+        "Family members helping one another with household tasks.",
+        "The family went to school."
+      ],
+      "answer": 1,
+      "explanation": "The story is about family members helping one another with household tasks."
+    },
+    {
+      "id": "s1_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who arranged the plates?",
+      "choices": [
+        "Eric",
+        "Maria Gleen",
+        "Jheffe Love"
+      ],
+      "answer": 1,
+      "explanation": "Maria Gleen arranged the plates on the table."
+    },
+    {
+      "id": "s1_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Trexie do?",
+      "choices": [
+        "Trexie swept the floor.",
+        "Maria Gleen arranged the plates.",
+        "Jheffe Love watered the plants outside."
+      ],
+      "answer": 0,
+      "explanation": "Trexie swept the floor."
+    },
+    {
+      "id": "s1_q4",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who watered the plants?",
+      "choices": [
+        "Eric",
+        "Jheffe Love",
+        "Trexie"
+      ],
+      "answer": 1,
+      "explanation": "Jheffe Love watered the plants outside."
+    },
+    {
+      "id": "s1_q5",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "Why were the family members happy after cleaning?",
+      "choices": [
+        "They were happy because they worked together and made their home tidy.",
+        "Only one person should do all the tasks.",
+        "Household tasks are never important."
+      ],
+      "answer": 0,
+      "explanation": "They were happy because they worked together and made their home tidy."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "arranged",
+      "meaning": "put things in order",
+      "filipino": "Inayos",
+      "cebuano": "Gihan-ay",
+      "example": "Maria Gleen arranged the plates on the table."
+    },
+    {
+      "word": "watered",
+      "meaning": "gave water to plants",
+      "filipino": "Diniligan",
+      "cebuano": "Gibubuan og tubig",
+      "example": "Jheffe Love watered the plants outside."
+    },
+    {
+      "word": "cooperation",
+      "meaning": "working together to reach a goal",
+      "filipino": "Pagtutulungan",
+      "cebuano": "Pagtinabangay",
+      "example": "Everyone completed a different task, and they had worked together."
+    },
+    {
+      "word": "household",
+      "meaning": "relating to a home and its daily tasks",
+      "filipino": "Pambahay",
+      "cebuano": "May kalabotan sa panimalay",
+      "example": "Eric and Jessie Jr. helped their mother clean their home."
+    },
+    {
+      "word": "responsibility",
+      "meaning": "a task or duty that someone should do",
+      "filipino": "Pananagutan",
+      "cebuano": "Responsibilidad",
+      "example": "Everyone completed a different task."
+    }
+  ],
+  "word_help": {
+    "a": "a word we use before one thing",
+    "eric": "the name of a boy in the story",
+    "and": "a word that joins two things together",
+    "jessie": "the name of a girl in the story",
+    "jr": "short for junior, used after a name",
+    "helped": "gave help",
+    "their": "belonging to them",
+    "mother": "the woman who is a child's parent",
+    "clean": "to make something free of dirt",
+    "home": "the place where a family lives",
+    "maria": "the name of a girl in the story",
+    "gleen": "the second name of Maria",
+    "arranged": "put things in order",
+    "the": "a word we use before a thing we know",
+    "plates": "flat round dishes for food",
+    "on": "touching the surface of something",
+    "table": "a flat piece of furniture with legs",
+    "trexie": "the name of a child in the story",
+    "swept": "cleaned by brushing",
+    "floor": "the flat ground you walk on inside a room",
+    "while": "at the same time as",
+    "jheffe": "the name of a boy in the story",
+    "love": "the name of a boy in the story",
+    "watered": "gave water to plants",
+    "plants": "living things that grow in the ground",
+    "outside": "not inside",
+    "everyone": "all the people together",
+    "completed": "finished",
+    "different": "not the same",
+    "task": "a piece of work to do",
+    "after": "at a later time than",
+    "cleaning": "making something free of dirt",
+    "they": "those people",
+    "looked": "used the eyes to see",
+    "at": "towards",
+    "tidy": "neat and in order",
+    "felt": "knew in the body or the heart",
+    "happy": "feeling glad",
+    "because": "the reason why",
+    "had": "did or kept something in the past",
+    "worked": "did a job",
+    "together": "with each other"
+  },
+  "activities": [
+    {
+      "id": "s1_sim_main_idea_or_detail",
+      "type": "match",
+      "skill": "main_idea",
+      "prompt": "Is this the main idea or a supporting detail?",
+      "hint": "The main idea is what the whole story is mostly about.",
+      "explanation": "The main idea is what the story is mostly about. The other statements are the details that explain it.",
+      "match_pairs": [
+        {
+          "prompt": "The family helped one another.",
+          "options": [
+            "Main idea",
+            "Supporting detail"
+          ],
+          "answer": 0,
+          "explanation": "This is the main idea, because every task in the story shows the family helping one another."
+        },
+        {
+          "prompt": "Trexie swept the floor.",
+          "options": [
+            "Main idea",
+            "Supporting detail"
+          ],
+          "answer": 1,
+          "explanation": "This is a supporting detail. It explains how the family helped one another."
+        },
+        {
+          "prompt": "Maria Gleen arranged the plates.",
+          "options": [
+            "Main idea",
+            "Supporting detail"
+          ],
+          "answer": 1,
+          "explanation": "This is a supporting detail. It is one task that shows the family helping one another."
+        }
+      ]
+    },
+    {
+      "id": "s1_sim_complete_arranged",
+      "type": "complete_sentence",
+      "skill": "vocabulary",
+      "prompt": "Choose the word that completes the sentence.",
+      "sentence": "Maria Gleen ____ the plates on the table.",
+      "choices": [
+        "arranged",
+        "watered",
+        "cooperation"
+      ],
+      "answer": 0,
+      "hint": "Which word means put things in order?",
+      "explanation": "Arranged means put things in order, and the story says Maria Gleen arranged the plates."
+    },
+    {
+      "id": "s1_sim_complete_watered",
+      "type": "complete_sentence",
+      "skill": "vocabulary",
+      "prompt": "Choose the word that completes the sentence.",
+      "sentence": "Jheffe Love ____ the plants.",
+      "choices": [
+        "watered",
+        "arranged",
+        "responsibility"
+      ],
+      "answer": 0,
+      "hint": "Which word means gave water to plants?",
+      "explanation": "Watered means gave water to plants."
+    },
+    {
+      "id": "s1_sim_complete_cooperation",
+      "type": "complete_sentence",
+      "skill": "vocabulary",
+      "prompt": "Choose the word that completes the sentence.",
+      "sentence": "The family showed ____ by working together.",
+      "choices": [
+        "cooperation",
+        "household",
+        "arranged"
+      ],
+      "answer": 0,
+      "hint": "Which word means working together to reach a goal?",
+      "explanation": "Cooperation means working together to reach a goal."
+    },
+    {
+      "id": "s1_sim_explain_the_word",
+      "type": "match",
+      "skill": "vocabulary",
+      "prompt": "Match each word with its meaning.",
+      "hint": "Open Word Help if you are not sure.",
+      "explanation": "Each word was matched with its own meaning.",
+      "match_pairs": [
+        {
+          "prompt": "arranged",
+          "options": [
+            "put things in order",
+            "gave water to plants",
+            "working together to reach a goal"
+          ],
+          "answer": 0,
+          "explanation": "Arranged means put things in order."
+        },
+        {
+          "prompt": "watered",
+          "options": [
+            "a task or duty that someone should do",
+            "put things in order",
+            "gave water to plants"
+          ],
+          "answer": 2,
+          "explanation": "Watered means gave water to plants."
+        },
+        {
+          "prompt": "cooperation",
+          "options": [
+            "gave water to plants",
+            "put things in order",
+            "working together to reach a goal"
+          ],
+          "answer": 2,
+          "explanation": "Cooperation means working together to reach a goal."
+        },
+        {
+          "prompt": "household",
+          "options": [
+            "relating to a home and its daily tasks",
+            "working together to reach a goal",
+            "a task or duty that someone should do"
+          ],
+          "answer": 0,
+          "explanation": "Household means relating to a home and its daily tasks."
+        },
+        {
+          "prompt": "responsibility",
+          "options": [
+            "put things in order",
+            "a task or duty that someone should do",
+            "gave water to plants"
+          ],
+          "answer": 1,
+          "explanation": "Responsibility is a task or duty that someone should do."
+        }
+      ]
+    }
+  ],
+  "game_content": {
+    "main_idea_board": {
+      "title": "Build the Main Idea",
+      "intro": "Find the main idea and attach the details that support it.",
+      "board_label": "Build the Main Idea",
+      "ideas": [
+        {
+          "id": "idea_main",
+          "text": "The family helped one another clean their home.",
+          "correct": true
+        },
+        {
+          "id": "idea_house",
+          "text": "The family bought a new house.",
+          "correct": false
+        },
+        {
+          "id": "idea_school",
+          "text": "The family went to school.",
+          "correct": false
+        }
+      ],
+      "details": [
+        {
+          "id": "detail_swept",
+          "text": "Trexie swept the floor.",
+          "correct": true
+        },
+        {
+          "id": "detail_swim",
+          "text": "The family went swimming.",
+          "correct": false
+        },
+        {
+          "id": "detail_clothes",
+          "text": "The mother bought new clothes.",
+          "correct": false
+        }
+      ],
+      "questions": [
+        {
+          "id": "s1_game_q1",
+          "prompt": "Choose the best main idea.",
+          "choices": [
+            "The family bought a new house.",
+            "The family helped one another clean their home.",
+            "The family went to school."
+          ],
+          "answer": 1,
+          "skill": "main_idea",
+          "explanation": "The family helped one another clean their home. That is what the whole story is about."
+        },
+        {
+          "id": "s1_game_q2",
+          "prompt": "Which detail supports the main idea?",
+          "choices": [
+            "Trexie swept the floor.",
+            "The family went swimming.",
+            "The mother bought new clothes."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Trexie sweeping the floor is one of the tasks that shows the family helping one another."
+        },
+        {
+          "id": "s1_game_q3",
+          "prompt": "Who arranged the plates?",
+          "choices": [
+            "Eric",
+            "Maria Gleen",
+            "Jheffe Love"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "explanation": "The story says Maria Gleen arranged the plates on the table."
+        },
+        {
+          "id": "s1_game_q4",
+          "prompt": "What does cooperation mean?",
+          "choices": [
+            "Working together",
+            "Working alone all the time",
+            "Leaving a task unfinished"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Cooperation means working together to reach a goal."
+        },
+        {
+          "id": "s1_game_q5",
+          "prompt": "What lesson can learners get from the story?",
+          "choices": [
+            "Only one person should do all the tasks.",
+            "Helping one another can make tasks easier.",
+            "Household tasks are never important."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "explanation": "Helping one another can make tasks easier, and the family felt happy after they worked together."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[
+  { "tap": "Continue" },
+  { "wait": 2200 },
+  { "shot": "qa_32_game_intro" },
+  { "dump": true }
+]

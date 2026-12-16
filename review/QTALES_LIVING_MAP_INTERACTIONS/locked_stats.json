@@ -1,0 +1,139 @@
+{
+  "artwork_sha256": "CCE200764EB2C7177190FE686D14856D2B67CDF14B6D3331F1E97B7C96431145",
+  "viewports": {
+    "360x640": {
+      "stage_css": {
+        "left": 34.24,
+        "top": 114.2,
+        "width": 291.53,
+        "height": 518.0
+      },
+      "regions": {
+        "story_3_locked": {
+          "box": [
+            130,
+            563,
+            314,
+            747
+          ],
+          "diff": {
+            "changed_pixels": 2247,
+            "total_pixels": 33856,
+            "changed_percent": 6.637,
+            "max_delta": 55
+          }
+        },
+        "story_4_locked": {
+          "box": [
+            402,
+            586,
+            586,
+            770
+          ],
+          "diff": {
+            "changed_pixels": 1205,
+            "total_pixels": 33856,
+            "changed_percent": 3.559,
+            "max_delta": 142
+          }
+        },
+        "story_2_current": {
+          "box": [
+            427,
+            397,
+            611,
+            581
+          ],
+          "diff": {
+            "changed_pixels": 3929,
+            "total_pixels": 33856,
+            "changed_percent": 11.605,
+            "max_delta": 214
+          }
+        },
+        "story_1_completed": {
+          "box": [
+            102,
+            380,
+            286,
+            564
+          ],
+          "diff": {
+            "changed_pixels": 905,
+            "total_pixels": 33856,
+            "changed_percent": 2.673,
+            "max_delta": 99
+          }
+        }
+      },
+      "marker_count": 8
+    },
+    "390x844": {
+      "stage_css": {
+        "left": 15.5,
+        "top": 119.06,
+        "width": 359.0,
+        "height": 637.88
+      },
+      "regions": {
+        "story_3_locked": {
+          "box": [
+            128,
+            671,
+            312,
+            855
+          ],
+          "diff": {
+            "changed_pixels": 1212,
+            "total_pixels": 33856,
+            "changed_percent": 3.58,
+            "max_delta": 160
+          }
+        },
+        "story_4_locked": {
+          "box": [
+            463,
+            699,
+            647,
+            883
+          ],
+          "diff": {
+            "changed_pixels": 1100,
+            "total_pixels": 33856,
+            "changed_percent": 3.249,
+            "max_delta": 157
+          }
+        },
+        "story_2_current": {
+          "box": [
+            494,
+            467,
+            678,
+            651
+          ],
+          "diff": {
+            "changed_pixels": 5562,
+            "total_pixels": 33856,
+            "changed_percent": 16.428,
+            "max_delta": 215
+          }
+        },
+        "story_1_completed": {
+          "box": [
+            94,
+            447,
+            278,
+            631
+          ],
+          "diff": {
+            "changed_pixels": 1270,
+            "total_pixels": 33856,
+            "changed_percent": 3.751,
+            "max_delta": 195
+          }
+        }
+      },
+      "marker_count": 8
+    }
+  }
+}

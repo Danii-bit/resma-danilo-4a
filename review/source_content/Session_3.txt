@@ -1,0 +1,120 @@
+[word/document.xml] Technological/Pedagogical Innovation Content
+[word/document.xml] Least Learned Competency and Code:EN4LR-I-1 Comprehend literary texts.The target skills           include identifying the main idea, finding key details, sequencing events, and drawing conclusions.
+[word/document.xml] Week
+[word/document.xml] 3
+[word/document.xml] Learning Competency Chunk
+[word/document.xml] Identify key details and arrange the events of a literary text in the correct sequence using the beginning, middle, and ending of the story.
+[word/document.xml] Learning Objective
+[word/document.xml] At the end of the session, Grade 4 learners should be able to identify important story events, arrange illustrated events in chronological order, and explain the lesson about respect and helping others.
+[word/document.xml] Activity/Step 1
+[word/document.xml] Example: LEARN
+[word/document.xml] Purpose: Teach learners how to recognize the order of events in a story.
+[word/document.xml] Screen Title: Learn About Story Sequence
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen introduces the meaning of story sequence through illustrated examples. It explains that events happen in an order: first, next, then, and finally. Vocabulary cards provide simple meanings, translations, and illustrations. An optional speaker icon plays pronunciation audio when available offline.
+[word/document.xml] Vocabulary Cards:
+[word/document.xml] Respect — treating others with care; paggalang; pagtahod.
+[word/document.xml] Visitor — someone who comes to a place; bisita; bisita.
+[word/document.xml] Politely — in a respectful way; nang magalang; sa matinahurong paagi.
+[word/document.xml] Quietly — without making much noise; nang tahimik; sa hilom nga paagi.
+[word/document.xml] Guided — showed someone where to go; ginabayan; gigiyahan.
+[word/document.xml] Learning Process:
+[word/document.xml] Learners examine sample pictures and identify which event happens first and which follows. The application explains that understanding the order of events helps readers understand what happened in a story.
+[word/document.xml] Navigation: Back, Next, Word Help, and Home.
+[word/document.xml] Activity/Step 2
+[word/document.xml] Example: EXPLORE
+[word/document.xml] Purpose: Help learners understand a story and recognize the order of its important events.
+[word/document.xml] Screen Title: Explore the Story — A Sunday Visit
+[word/document.xml] Story:
+[word/document.xml] One Sunday, John Marco, Rigie, and Reonah visited the church. Sweet reminded them to speak quietly and show respect for the people inside. During their visit, they saw an older visitor looking for a seat. Meldred kindly helped the visitor find a place to sit. The visitor thanked Meldred, and the children continued their visit peacefully.
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The story appears in short paragraphs with illustrations representing the events. Learners can tap unfamiliar words to open Word Help. The screen also includes a Read Again button and a simple event guide labeled First, Next, Then, and Finally.
+[word/document.xml] Explore Questions:
+[word/document.xml] 1.Where did John Marco, Rigie, and Reonah go?
+[word/document.xml] Answer: They went to the church.
+[word/document.xml] 2.Who reminded the children to speak quietly?
+[word/document.xml] Answer: Sweet.
+[word/document.xml] 3.What did the children see during their visit?
+[word/document.xml] Answer: An older visitor looking for a seat.
+[word/document.xml] 4.Who helped the older visitor?
+[word/document.xml] Answer: Meldred.
+[word/document.xml] 5.What happened after Meldred helped the visitor?
+[word/document.xml] Answer: The visitor thanked Meldred.
+[word/document.xml] 6.What lesson can we learn from the story?
+[word/document.xml] Answer: We should respect others and help people who need assistance.
+[word/document.xml] Navigation: Back, Next, Read Again, and Word Help.
+[word/document.xml] Activity/Step 3
+[word/document.xml] Example: SIMULATE
+[word/document.xml] Purpose: Let learners practice sequencing events before completing the main picture-ordering game.
+[word/document.xml] Screen Title: Practice the Story Sequence
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen displays short statements about the story and four sequence labels: First, Next, Then, and Finally. Learners match each statement with the correct position. The application gives immediate feedback and provides hints when needed.
+[word/document.xml] Practice Tasks:
+[word/document.xml] Arrange these events in the correct order:
+[word/document.xml] A. The visitor thanked Meldred.
+[word/document.xml] B. The children visited the church.
+[word/document.xml] C. Sweet reminded the children to speak quietly.
+[word/document.xml] D. Meldred helped the older visitor find a seat.
+[word/document.xml] Correct Order:
+[word/document.xml] B — The children visited the church.
+[word/document.xml] C — Sweet reminded the children to speak quietly.
+[word/document.xml] D — Meldred helped the older visitor find a seat.
+[word/document.xml] A — The visitor thanked Meldred.
+[word/document.xml] Additional Practice Questions:
+[word/document.xml] 1.Which event happened first?
+[word/document.xml] Answer: The children visited the church.
+[word/document.xml] 2.Which event happened after Sweet's reminder?
+[word/document.xml] Answer: Meldred helped the older visitor find a seat.
+[word/document.xml] 3.Which event happened last?
+[word/document.xml] Answer: The visitor thanked Meldred.
+[word/document.xml] 4.Why is it important to arrange events correctly?
+[word/document.xml] Answer: It helps us understand what happened in the story.
+[word/document.xml] Feedback: The application explains incorrect answers and allows learners to rearrange the events until they understand the sequence.
+[word/document.xml] Navigation: Back, Try Again, Word Help, and Next to Game.
+[word/document.xml] Activity/Step 4
+[word/document.xml] Example: PLAY
+[word/document.xml] Purpose: Assess and strengthen learners’ ability to sequence events and understand the story’s meaning.
+[word/document.xml] Main Game: Put the Pictures in Order
+[word/document.xml] Screen Title: Put the Pictures in Order — A Sunday Visit!
+[word/document.xml] Screen Layout and Features:
+[word/document.xml] The screen displays four shuffled picture cards and four numbered spaces. Each picture represents one event from the story. Learners can drag a picture into a numbered space or tap a picture and then tap the space where it belongs. The screen includes Check Order, Hint, Word Help, Try Again, and Finish buttons.
+[word/document.xml] Picture Cards:
+[word/document.xml] Picture A: John Marco, Rigie, and Reonah arrive at the church.
+[word/document.xml] Picture B: Sweet reminds the children to speak quietly.
+[word/document.xml] Picture C: Meldred helps an older visitor find a seat.
+[word/document.xml] Picture D: The visitor thanks Meldred, and the children continue their visit peacefully.
+[word/document.xml] Correct Picture Sequence:
+[word/document.xml] Picture A — The children visit the church.
+[word/document.xml] Picture B — Sweet reminds them to speak quietly.
+[word/document.xml] Picture C — Meldred helps the older visitor.
+[word/document.xml] Picture D — The visitor thanks Meldred.
+[word/document.xml] Game Instructions:
+[word/document.xml] Look carefully at all four pictures.
+[word/document.xml] Remember what happened in the story.
+[word/document.xml] Place the pictures in the correct order, from first to last.
+[word/document.xml] Select Check Order to see whether the sequence is correct.
+[word/document.xml] Use Hint or Word Help if you need assistance.
+[word/document.xml] Correct any mistakes, then select Finish.
+[word/document.xml] Answer the comprehension questions after arranging the pictures.
+[word/document.xml] Post-Game Questions:
+[word/document.xml] 1.What happened first in the story?
+[word/document.xml] Answer: The children visited the church.
+[word/document.xml] 2.Who reminded the children to speak quietly?
+[word/document.xml] Answer: Sweet.
+[word/document.xml] 3 What did Meldred do?
+[word/document.xml] Answer: Meldred helped an older visitor find a seat.
+[word/document.xml] 4.What happened after Meldred helped the visitor?
+[word/document.xml] Answer: The visitor thanked Meldred.
+[word/document.xml] 5.What lesson does the story teach?
+[word/document.xml] Answer: We should respect others and help people who need assistance.
+[word/document.xml] Scoring and Feedback:
+[word/document.xml] Each correctly positioned picture: 1 point, for a total of 4 points.
+[word/document.xml] Each correctly answered comprehension question: 1 point, for a total of 5 points.
+[word/document.xml] Maximum score: 9 points.
+[word/document.xml] The application displays the score, explains errors, and allows learners to try again. Learners can review the story and vocabulary before making another attempt.
+[word/document.xml] Individual Mode: One learner arranges the pictures and answers the questions independently.
+[word/document.xml] Partner Mode: Two learners take turns placing pictures and discuss which event comes first, next, then, and last.
+[word/document.xml] Expected Learning Outcome: Learners improve their understanding of story sequence, identify important details, and explain the lesson of the story.
+[word/header1.xml] center-25400
+[word/header1.xml] Republic of the Philippines
+[word/header1.xml] North Eastern Mindanao State University

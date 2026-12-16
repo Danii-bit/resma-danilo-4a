@@ -1,0 +1,360 @@
+{
+  "id": 7,
+  "session": 7,
+  "title": "Helping Our Barangay",
+  "location": "The barangay hall",
+  "environment": "barangay",
+  "illustration": "barangay",
+  "map_note": "Where neighbours help",
+  "map_position": {
+    "x": 0.33,
+    "y": 0.8
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Children prepare for a barangay clean-up together.",
+  "competency": "Identify the main idea and key details; understand vocabulary; draw conclusions about community cooperation.",
+  "competency_chunk": "Identifying the main idea, recognizing key details, understanding vocabulary, and drawing conclusions about community cooperation.",
+  "learning_objective": "At the end of the session, learners will be able to identify the important actions in the story, explain at least five vocabulary words, and complete the Barangay Mission Board using information from the text.",
+  "learn_title": "Learn About Helping Our Barangay",
+  "learn_intro": "Help learners understand main ideas, supporting details, and community-related vocabulary.",
+  "learn_body": [
+    "A short explanation introduces main ideas, supporting details, and the importance of reading carefully to understand what characters do."
+  ],
+  "designated_game": "mission_board",
+  "pages": [
+    {
+      "text": "Roy Jr., Andrey, and Clarence went to the barangay hall. They participated in a clean-up.",
+      "illustration": "barangay"
+    },
+    {
+      "text": "Hanna Larissa and Elizabeth organized the tools. Joyful collected the sacks for trash.",
+      "illustration": "barangay"
+    },
+    {
+      "text": "The tools and sacks were the supplies. The kids worked as a team. Soon all was set.",
+      "illustration": "barangay"
+    },
+    {
+      "text": "They learned that it is good to work together. It made the place better. Each kid had a responsibility. Each one did a good job.",
+      "illustration": "barangay"
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s7_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Why did the children visit the barangay hall?",
+      "choices": [
+        "They visited to help prepare for a community clean-up.",
+        "They visited to buy snacks.",
+        "They visited to play basketball."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "They visited to help prepare for a community clean-up.",
+      "sentence": ""
+    },
+    {
+      "id": "s7_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who organized the cleaning tools?",
+      "choices": [
+        "Hanna Larissa and Elizabeth",
+        "Joyful and Clarence",
+        "Roy Jr. and Andrey"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Hanna Larissa and Elizabeth organized the tools.",
+      "sentence": ""
+    },
+    {
+      "id": "s7_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Joyful collect?",
+      "choices": [
+        "Sacks for the trash.",
+        "The cleaning tools.",
+        "The children's bags."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Joyful collected the sacks for trash.",
+      "sentence": ""
+    },
+    {
+      "id": "s7_q4",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "What does “participated” mean?",
+      "choices": [
+        "Took part in an activity.",
+        "Watched from far away.",
+        "Finished an activity alone."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Participated means took part in an activity.",
+      "sentence": ""
+    },
+    {
+      "id": "s7_q5",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "What is the main idea of the story?",
+      "choices": [
+        "Children can help their community by cooperating and completing their responsibilities.",
+        "The barangay hall is a big building.",
+        "Cleaning tools are hard to find."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Children can help their community by cooperating and completing their responsibilities.",
+      "sentence": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "collected",
+      "meaning": "gathered things together",
+      "filipino": "Tinipon",
+      "cebuano": "Gipundok",
+      "example": "Joyful collected the sacks for trash."
+    },
+    {
+      "word": "responsibility",
+      "meaning": "a duty that someone should do",
+      "filipino": "Pananagutan",
+      "cebuano": "Responsibilidad",
+      "example": "Each kid had a responsibility."
+    },
+    {
+      "word": "organized",
+      "meaning": "arranged things in order",
+      "filipino": "Inayos",
+      "cebuano": "Gihan-ay",
+      "example": "Hanna Larissa and Elizabeth organized the tools."
+    },
+    {
+      "word": "supplies",
+      "meaning": "materials or items needed for a task",
+      "filipino": "Mga kagamitan",
+      "cebuano": "Mga gamit",
+      "example": "The tools and sacks were the supplies."
+    },
+    {
+      "word": "participated",
+      "meaning": "took part in an activity",
+      "filipino": "Nakilahok",
+      "cebuano": "Miapil",
+      "example": "They participated in a clean-up."
+    }
+  ],
+  "activities": [
+    {
+      "id": "s7_sim_person_action",
+      "type": "match",
+      "skill": "detail",
+      "prompt": "Match the person and action.",
+      "hint": "Reread the story to see who did each job.",
+      "explanation": "Each person was matched with the action they did in the story.",
+      "match_pairs": [
+        {
+          "prompt": "Hanna Larissa and Elizabeth",
+          "options": [
+            "organized the tools",
+            "collected sacks",
+            "participated in getting ready for the clean-up"
+          ],
+          "answer": 0,
+          "explanation": "Hanna Larissa and Elizabeth organized the tools."
+        },
+        {
+          "prompt": "Joyful",
+          "options": [
+            "organized the tools",
+            "collected sacks",
+            "participated in getting ready for the clean-up"
+          ],
+          "answer": 1,
+          "explanation": "Joyful collected the sacks for trash."
+        },
+        {
+          "prompt": "Roy Jr., Andrey, and Clarence",
+          "options": [
+            "organized the tools",
+            "collected sacks",
+            "participated in getting ready for the clean-up"
+          ],
+          "answer": 2,
+          "explanation": "Roy Jr., Andrey, and Clarence participated in getting ready for the clean-up."
+        }
+      ]
+    },
+    {
+      "id": "s7_sim_supporting_detail",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Which detail supports the idea that the children worked together?",
+      "choices": [
+        "They organized tools and collected sacks for the clean-up.",
+        "The barangay hall was near the road.",
+        "The children went home early."
+      ],
+      "answer": 0,
+      "hint": "Look for the actions that different children did.",
+      "explanation": "They organized tools and collected sacks for the clean-up.",
+      "sentence": ""
+    },
+    {
+      "id": "s7_sim_vocabulary",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Complete the sentence.",
+      "choices": [
+        "participated",
+        "collected",
+        "organized"
+      ],
+      "answer": 0,
+      "hint": "Which word means took part?",
+      "explanation": "Participated means took part in an activity.",
+      "sentence": "The children ______ in preparing for the clean-up."
+    }
+  ],
+  "game_content": {
+    "mission_board": {
+      "title": "Barangay Mission Board — Complete the Missions!",
+      "intro": "Complete five missions by answering questions about the story.",
+      "missions": [],
+      "questions": [
+        {
+          "id": "s7_game_q1",
+          "mission": "Mission 1: The clean-up",
+          "prompt": "What was the community preparing for?",
+          "choices": [
+            "A community clean-up.",
+            "A school program.",
+            "A birthday party."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "The children participated in a clean-up at the barangay hall."
+        },
+        {
+          "id": "s7_game_q2",
+          "mission": "Mission 2: The tools",
+          "prompt": "What does “organized” mean?",
+          "choices": [
+            "Arranged things in order.",
+            "Threw things away.",
+            "Bought new things."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Organized means arranged things in order."
+        },
+        {
+          "id": "s7_game_q3",
+          "mission": "Mission 3: The sacks",
+          "prompt": "What did Joyful collect?",
+          "choices": [
+            "Sacks for the trash.",
+            "The cleaning tools.",
+            "The children's bags."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Joyful collected the sacks for trash."
+        },
+        {
+          "id": "s7_game_q4",
+          "mission": "Mission 4: The duty",
+          "prompt": "What does “responsibility” mean?",
+          "choices": [
+            "A duty that someone should do.",
+            "A kind of tool.",
+            "A place in the barangay."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Responsibility means a duty that someone should do."
+        },
+        {
+          "id": "s7_game_q5",
+          "mission": "Mission 5: The team",
+          "prompt": "What can you conclude about the children?",
+          "choices": [
+            "They cooperated and contributed to a community activity.",
+            "They worked alone and did not help.",
+            "They forgot about the clean-up."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "They cooperated and contributed to a community activity."
+        }
+      ]
+    }
+  },
+  "word_help": {
+    "a": "a word we use before one thing",
+    "all": "every one",
+    "and": "a word that joins two things",
+    "andrey": "the name of a boy in the story",
+    "as": "together in the role of",
+    "barangay": "a small community or its local office",
+    "better": "of higher quality; improved",
+    "clarence": "the name of a boy in the story",
+    "clean": "free from dirt",
+    "collected": "gathered things together",
+    "did": "did or completed",
+    "each": "every one",
+    "elizabeth": "the name of a girl in the story",
+    "for": "because of; intended to help",
+    "good": "kind, right or of high quality",
+    "had": "owned or experienced in the past",
+    "hall": "a large room or building",
+    "hanna": "the name of a girl in the story",
+    "in": "inside or within",
+    "is": "a form of the word be",
+    "it": "the thing being talked about",
+    "job": "a piece of work",
+    "joyful": "the name of a child in the story",
+    "jr": "short for Junior, used after a name",
+    "kid": "a child",
+    "kids": "children",
+    "larissa": "the second name of Hanna",
+    "learned": "found out or understood something new",
+    "made": "created or caused",
+    "one": "the number 1",
+    "organized": "arranged things in order",
+    "participated": "took part in an activity",
+    "place": "a spot or position",
+    "responsibility": "a duty that someone should do",
+    "roy": "the name of a boy in the story",
+    "sacks": "large bags",
+    "set": "put in place or prepared",
+    "soon": "in a short time",
+    "supplies": "materials or items needed for a task",
+    "team": "people working together",
+    "that": "the one being talked about",
+    "the": "a word used before a known thing",
+    "they": "those people",
+    "to": "towards, or used before a verb",
+    "together": "with each other",
+    "tools": "things used to do work",
+    "trash": "things thrown away",
+    "up": "towards a higher place",
+    "was": "a form of the word be, in the past",
+    "went": "moved to another place",
+    "were": "a form of the word be, in the past",
+    "work": "a job or effort",
+    "worked": "did a job or effort"
+  }
+}

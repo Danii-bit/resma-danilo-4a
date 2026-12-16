@@ -1,0 +1,35 @@
+{
+  "captured_frames": 59,
+  "used_frames": 59,
+  "dropped_leading_frames": 0,
+  "artwork_appeared_at_s": 0.113,
+  "screencast_seconds": 5.533,
+  "frame_size": [
+    390,
+    844
+  ],
+  "artwork_crop_device_px": [
+    15,
+    119,
+    374,
+    756
+  ],
+  "gif_frames": 51,
+  "gif_frame_ms": 100,
+  "webm_fps": 12,
+  "webm_read_back": {
+    "frames_written": 67,
+    "frames_read_back": 67,
+    "max_frame_delta": 255
+  },
+  "changed_pixels_by_frame": [
+    0,
+    25213,
+    36417,
+    29589,
+    28176,
+    22442,
+    24148
+  ],
+  "note": "Genuine CDP screencast of the release web build; the GIF and WebM are resampled for playback."
+}

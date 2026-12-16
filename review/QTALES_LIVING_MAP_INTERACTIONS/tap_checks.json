@@ -1,0 +1,9 @@
+{
+  "tap_frames_after_tap": 5,
+  "tap_frames_brightest_rise_px": 135,
+  "tap_sparkle_in_screencast": false,
+  "tap_sparkle_note": "Screencast frames arrive about 0.4 s late - longer than the 320 ms tap beat - so the sparkle is verified by the widget pixel test, not by a browser still.",
+  "available_story_2_opens_after_tap": true,
+  "available_story_2_route_seen": true,
+  "locked_story_3_dialog_after_tap": true
+}

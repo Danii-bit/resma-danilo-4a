@@ -1,0 +1,18 @@
+{
+  "screencast_frames": 288,
+  "screencast_seconds": 7.947,
+  "frame_size": [
+    390,
+    844
+  ],
+  "artwork_crop_device_px": [
+    15,
+    119,
+    374,
+    756
+  ],
+  "gif_frames": 80,
+  "gif_frame_ms": 100,
+  "webm_fps": 12,
+  "note": "Frames are genuine CDP screencast captures of the release web build; the GIF/WebM are resampled for playback."
+}

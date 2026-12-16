@@ -1,0 +1,20 @@
+{
+  "name": "appdev_v3",
+  "version": "1.0.0",
+  "description": "Grade 4 pair-based reading comprehension adventure, rebuilt from the verified Q-Tales (Godot) reference.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "freebuff": "^0.2.36"
+  }
+}

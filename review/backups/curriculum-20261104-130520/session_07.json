@@ -1,0 +1,36 @@
+{
+  "id": 7,
+  "session": 7,
+  "title": "Helping Our Barangay",
+  "location": "The barangay hall",
+  "environment": "barangay",
+  "illustration": "barangay",
+  "map_note": "Where neighbours help",
+  "map_position": {
+    "x": 0.33,
+    "y": 0.8
+  },
+  "is_placeholder": true,
+  "content_ready": false,
+  "content_status": "awaiting_source",
+  "content_note": "The story passage, the 5 comprehension questions and their answer key for this session have not been supplied yet. The session is registered and its PLAY game is built, and it will open as soon as the source material arrives.",
+  "required_score": 0.8,
+  "description": "The session flow for this story is ready. Its own text is still on the way.",
+  "competency": "Identify the main idea and key details; understand vocabulary; draw conclusions about community cooperation.",
+  "learn_title": "Learn About Helping Our Barangay",
+  "learn_intro": "Learn the words that describe helping in your own community.",
+  "learn_body": [],
+  "designated_game": "mission_board",
+  "expected_question_count": 5,
+  "expected_simulate": [
+    "Match a person with an action.",
+    "Choose the supporting detail.",
+    "Practise vocabulary in context."
+  ],
+  "explore_questions": [],
+  "pages": [],
+  "vocabulary": [],
+  "word_help": {},
+  "activities": [],
+  "game_content": {}
+}

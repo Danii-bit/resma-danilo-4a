@@ -1,0 +1,29 @@
+{
+    "id":  5,
+    "title":  "Voices in the Marketplace",
+    "location":  "The Busy Market",
+    "environment":  "marketplace",
+    "illustration":  "marketplace",
+    "map_note":  "Where neighbours trade",
+    "map_position":  {
+                         "x":  0.32,
+                         "y":  0.55
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "Every stall in the market has a voice and a story. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "marketplace",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of Voices in the Marketplace will be placed here when the client supplies the localized legend material for The Busy Market."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}

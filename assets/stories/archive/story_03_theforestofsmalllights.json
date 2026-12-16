@@ -1,0 +1,29 @@
+{
+    "id":  3,
+    "title":  "The Forest of Small Lights",
+    "location":  "The Pine Forest",
+    "environment":  "forest",
+    "illustration":  "forest",
+    "map_note":  "Where the fireflies wait",
+    "map_position":  {
+                         "x":  0.33,
+                         "y":  0.3
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "Deep in the pine forest, lights blink after dark. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "forest",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of The Forest of Small Lights will be placed here when the client supplies the localized legend material for The Pine Forest."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}

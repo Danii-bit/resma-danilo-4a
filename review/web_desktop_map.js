@@ -1,0 +1,22 @@
+﻿const { chromium } = require('playwright');
+(async () => {
+  const browser = await chromium.launch({ channel: 'chrome', headless: true });
+  const page = await browser.newPage({ viewport: { width: 1366, height: 768 } });
+  await page.goto('http://localhost:5180', { waitUntil: 'load', timeout: 60000 });
+  await page.waitForFunction(() => !document.getElementById('boot'), null, { timeout: 240000 });
+  await page.mouse.click(683, 443);
+  await page.waitForTimeout(1000);
+  await page.mouse.click(700, 400);
+  await page.keyboard.type('Ana', { delay: 25 });
+  await page.mouse.click(700, 532);
+  await page.keyboard.type('Ben', { delay: 25 });
+  await page.mouse.click(683, 668);
+  await page.waitForTimeout(2000);
+  await page.screenshot({ path: 'review/web_shots/85_desktop_avatar1.png' });
+  await page.mouse.click(683, 668);
+  await page.waitForTimeout(2000);
+  await page.mouse.click(683, 668);
+  await page.waitForTimeout(3000);
+  await page.screenshot({ path: 'review/web_shots/86_desktop_map.png' });
+  await browser.close();
+})();

@@ -1,0 +1,8 @@
+[
+  { "tap": "cooperation" },
+  { "wait": 900 },
+  { "tap": "Continue" },
+  { "wait": 1400 },
+  { "shot": "qa_26_task5" },
+  { "dump": true }
+]

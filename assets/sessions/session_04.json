@@ -1,0 +1,456 @@
+{
+  "id": 4,
+  "session": 4,
+  "title": "The Helpful Classmates",
+  "location": "The classroom",
+  "environment": "school",
+  "illustration": "school",
+  "map_note": "Where clues hide",
+  "map_position": {
+    "x": 0.7,
+    "y": 0.425
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Christian asks his classmates for help with an unfamiliar word.",
+  "competency": "Identify the main idea and supporting details; use context clues and multilingual support to understand unfamiliar words.",
+  "competency_chunk": "Identifying the main idea and supporting details in a literary text while using context clues and multilingual vocabulary support to understand unfamiliar words.",
+  "learning_objective": "At the end of the session, learners will be able to identify the main idea of the story, use context clues to explain unfamiliar words, identify supporting details, and complete the Word Hunt game.",
+  "learn_title": "Learn About Context Clues",
+  "learn_intro": "Help learners understand context clues and reading comprehension skills before reading the story.",
+  "learn_body": [
+    "The application explains that context clues are words or sentences around an unfamiliar word that help readers understand its meaning.",
+    "For example, if a character asks for help because a word is difficult, and a classmate explains it, the surrounding sentences help readers understand what \"explained\" means."
+  ],
+  "designated_game": "word_hunt",
+  "pages": [
+    {
+      "text": "Christian read a story in class.",
+      "illustration": "school"
+    },
+    {
+      "text": "He saw an unfamiliar word. He felt confused. \"I do not get it,\" he said.",
+      "illustration": "school"
+    },
+    {
+      "text": "He asked LJ Matt for help. LJ Matt read the line with him. Irish May explained the word. She showed him a clue in the words next to it.",
+      "illustration": "school"
+    },
+    {
+      "text": "Jed Riane and Eric helped Christian read the paragraph one more time. Then Christian got it! He knew what the story was about. \"Thank you, Jed Riane, Eric, LJ Matt, and Irish May,\" he said.",
+      "illustration": "school"
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s4_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What problem did Christian experience?",
+      "choices": [
+        "He did not understand an unfamiliar word.",
+        "He lost his book.",
+        "He could not find his classroom."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "He did not understand an unfamiliar word.",
+      "sentence": ""
+    },
+    {
+      "id": "s4_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who read the sentence with Christian?",
+      "choices": [
+        "LJ Matt",
+        "Eric",
+        "Irish May"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "LJ Matt read the line with him.",
+      "sentence": ""
+    },
+    {
+      "id": "s4_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "How did Irish May help?",
+      "choices": [
+        "She explained what the word meant and showed him a clue in the words around it.",
+        "She read the whole story to the class.",
+        "She gave Christian a new book."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "She explained what the word meant and showed him a clue in the words around it.",
+      "sentence": ""
+    },
+    {
+      "id": "s4_q4",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Jed Riane and Eric help Christian do?",
+      "choices": [
+        "They helped him reread the paragraph so he could understand the story.",
+        "They helped him carry his bag home.",
+        "They helped him write a new story."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "They helped him reread the paragraph so he could understand the story.",
+      "sentence": ""
+    },
+    {
+      "id": "s4_q5",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What is the main lesson of the story?",
+      "choices": [
+        "Readers can improve their understanding by using context clues, rereading, and asking for help.",
+        "A reader should never ask a classmate for help.",
+        "Only the teacher can explain a new word."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Readers can improve their understanding by using context clues, rereading, and asking for help.",
+      "sentence": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "unfamiliar",
+      "meaning": "not known or recognized",
+      "filipino": "Hindi pamilyar",
+      "cebuano": "Dili pamilyar",
+      "example": "He saw an unfamiliar word."
+    },
+    {
+      "word": "explained",
+      "meaning": "made something easier to understand",
+      "filipino": "Ipinaliwanag",
+      "cebuano": "Gipasabot",
+      "example": "Irish May explained the word."
+    },
+    {
+      "word": "paragraph",
+      "meaning": "a group of sentences about one main idea",
+      "filipino": "Talata",
+      "cebuano": "Parapo",
+      "example": "Jed Riane and Eric helped Christian read the paragraph one more time."
+    },
+    {
+      "word": "clue",
+      "meaning": "information that helps someone understand or solve something",
+      "filipino": "Palatandaan",
+      "cebuano": "Timailhan",
+      "example": "She showed him a clue in the words next to it."
+    },
+    {
+      "word": "confused",
+      "meaning": "unsure or unable to understand something",
+      "filipino": "Nalilito",
+      "cebuano": "Naglibog",
+      "example": "He felt confused."
+    }
+  ],
+  "activities": [
+    {
+      "id": "s4_sim_context_clue",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "What does explained mean in this context?",
+      "choices": [
+        "Made something easier to understand.",
+        "Read a sentence out loud.",
+        "Wrote a new word on the board."
+      ],
+      "answer": 0,
+      "hint": "Look at the words around explained.",
+      "explanation": "Explained means made something easier to understand.",
+      "sentence": "Christian felt confused by an unfamiliar word. Irish May explained what it meant and helped him understand it."
+    },
+    {
+      "id": "s4_sim_main_or_detail",
+      "type": "match",
+      "skill": "main_idea",
+      "prompt": "Main Idea or Supporting Detail?",
+      "hint": "The main idea is what the whole story is mostly about.",
+      "explanation": "The main idea is the big idea of the story. The other statements are details that support it.",
+      "match_pairs": [
+        {
+          "prompt": "Christian had trouble understanding a word.",
+          "options": [
+            "Main idea",
+            "Supporting detail"
+          ],
+          "answer": 1,
+          "explanation": "This is a supporting detail. It is one event in the story."
+        },
+        {
+          "prompt": "Classmates helped Christian understand the reading.",
+          "options": [
+            "Main idea",
+            "Supporting detail"
+          ],
+          "answer": 0,
+          "explanation": "This is the main idea. The whole story shows classmates helping Christian."
+        },
+        {
+          "prompt": "LJ Matt read the sentence with Christian.",
+          "options": [
+            "Main idea",
+            "Supporting detail"
+          ],
+          "answer": 1,
+          "explanation": "This is a supporting detail. It shows one way a classmate helped."
+        }
+      ]
+    },
+    {
+      "id": "s4_sim_reread_select",
+      "type": "match",
+      "skill": "vocabulary",
+      "prompt": "Reread and select the best meaning of each word.",
+      "hint": "Read the sentence again and look at the words around the word.",
+      "explanation": "Each word was matched with the meaning that fits the story.",
+      "match_pairs": [
+        {
+          "prompt": "unfamiliar",
+          "options": [
+            "not known or recognized",
+            "easy to read",
+            "written in a book"
+          ],
+          "answer": 0,
+          "explanation": "Unfamiliar means not known or recognized."
+        },
+        {
+          "prompt": "explained",
+          "options": [
+            "made something easier to understand",
+            "copied the word",
+            "closed the book"
+          ],
+          "answer": 0,
+          "explanation": "Explained means made something easier to understand."
+        },
+        {
+          "prompt": "paragraph",
+          "options": [
+            "a group of sentences about one main idea",
+            "a single letter",
+            "the cover of a book"
+          ],
+          "answer": 0,
+          "explanation": "A paragraph is a group of sentences about one main idea."
+        },
+        {
+          "prompt": "clue",
+          "options": [
+            "information that helps someone understand or solve something",
+            "a kind of chair",
+            "a loud sound"
+          ],
+          "answer": 0,
+          "explanation": "A clue is information that helps someone understand or solve something."
+        },
+        {
+          "prompt": "confused",
+          "options": [
+            "unsure or unable to understand something",
+            "very happy",
+            "fast asleep"
+          ],
+          "answer": 0,
+          "explanation": "Confused means unsure or unable to understand something."
+        }
+      ]
+    }
+  ],
+  "game_content": {
+    "word_hunt": {
+      "title": "Word Hunt — Find the Hidden Words!",
+      "intro": "Find each target word and choose the meaning that fits the story. Then answer the story questions.",
+      "hint": "Read the clue from the story, then choose the meaning that fits it.",
+      "words": [
+        {
+          "id": "w_unfamiliar",
+          "word": "unfamiliar",
+          "meaning": "not known or recognized",
+          "clue": "He saw an unfamiliar word.",
+          "options": [
+            "not known or recognized",
+            "easy to spell",
+            "read aloud"
+          ]
+        },
+        {
+          "id": "w_explained",
+          "word": "explained",
+          "meaning": "made something easier to understand",
+          "clue": "Irish May explained the word.",
+          "options": [
+            "made something easier to understand",
+            "copied the word",
+            "closed the book"
+          ]
+        },
+        {
+          "id": "w_paragraph",
+          "word": "paragraph",
+          "meaning": "a group of sentences about one main idea",
+          "clue": "Jed Riane and Eric helped Christian read the paragraph one more time.",
+          "options": [
+            "a group of sentences about one main idea",
+            "a single letter",
+            "the cover of a book"
+          ]
+        },
+        {
+          "id": "w_clue",
+          "word": "clue",
+          "meaning": "information that helps someone understand or solve something",
+          "clue": "She showed him a clue in the words next to it.",
+          "options": [
+            "information that helps someone understand or solve something",
+            "a kind of chair",
+            "a loud sound"
+          ]
+        },
+        {
+          "id": "w_confused",
+          "word": "confused",
+          "meaning": "unsure or unable to understand something",
+          "clue": "He felt confused.",
+          "options": [
+            "unsure or unable to understand something",
+            "very happy",
+            "fast asleep"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "s4_game_q1",
+          "prompt": "What does “unfamiliar” mean?",
+          "choices": [
+            "Not known or recognized.",
+            "Very easy to read.",
+            "Written in a book."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Unfamiliar means not known or recognized."
+        },
+        {
+          "id": "s4_game_q2",
+          "prompt": "What is a paragraph?",
+          "choices": [
+            "A group of sentences about one main idea.",
+            "A single word.",
+            "The title of a story."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "A paragraph is a group of sentences about one main idea."
+        },
+        {
+          "id": "s4_game_q3",
+          "prompt": "Which detail supports the main idea that classmates can help one another understand difficult reading?",
+          "choices": [
+            "Jed Riane and Eric helped Christian read the paragraph again.",
+            "Christian read a story in class.",
+            "The class had a reading lesson."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Jed Riane and Eric helped Christian read the paragraph again."
+        },
+        {
+          "id": "s4_game_q4",
+          "prompt": "Read: “Christian felt confused. Then his classmates helped him, and he understood the story.” What does “confused” mean?",
+          "choices": [
+            "Unsure or unable to understand something.",
+            "Happy and excited.",
+            "Ready to go home."
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "explanation": "Confused means unsure or unable to understand something."
+        },
+        {
+          "id": "s4_game_q5",
+          "prompt": "What is the main idea of the story?",
+          "choices": [
+            "Classmates can help one another understand difficult reading.",
+            "Reading is always easy.",
+            "Classmates should not talk in class."
+          ],
+          "answer": 0,
+          "skill": "main_idea",
+          "explanation": "Classmates can help one another understand difficult reading."
+        }
+      ]
+    }
+  },
+  "word_help": {
+    "a": "a word we use before one thing",
+    "about": "on the subject of",
+    "an": "a word we use before a vowel sound",
+    "and": "a word that joins two things",
+    "asked": "said a question or made a request",
+    "christian": "the name of a boy in the story",
+    "class": "a group of learners taught together",
+    "clue": "information that helps someone understand or solve something",
+    "confused": "unsure or unable to understand something",
+    "do": "to perform an action",
+    "eric": "the name of a boy in the story",
+    "explained": "made something easier to understand",
+    "felt": "knew in the body or the heart",
+    "for": "because of; intended to help",
+    "get": "understand or receive",
+    "got": "received or obtained",
+    "he": "that boy or man",
+    "help": "do something for someone",
+    "helped": "gave help",
+    "him": "that boy or man",
+    "i": "the person speaking",
+    "in": "inside or within",
+    "irish": "the first name of Irish May",
+    "it": "the thing being talked about",
+    "jed": "the name of a boy in the story",
+    "knew": "understood or was sure",
+    "line": "a row of words or a mark",
+    "lj": "the first part of the name LJ Matt",
+    "matt": "the second part of the name LJ Matt",
+    "may": "the second name of Irish",
+    "more": "a larger amount",
+    "next": "coming after this one",
+    "not": "a word that says something is untrue",
+    "one": "the number 1",
+    "paragraph": "a group of sentences about one main idea",
+    "read": "looked at words and understood them",
+    "riane": "the second name of Jed",
+    "said": "spoke words",
+    "saw": "used the eyes to see",
+    "she": "that girl or woman",
+    "showed": "let someone see",
+    "story": "a report of events, real or made up",
+    "thank": "say that you are grateful",
+    "the": "a word used before a known thing",
+    "then": "at that time; next",
+    "time": "the passing of moments; an occasion",
+    "to": "towards, or used before a verb",
+    "unfamiliar": "not known or recognized",
+    "was": "a form of the word be, in the past",
+    "what": "a word used to ask about something",
+    "with": "together with",
+    "word": "a single unit of language",
+    "words": "units of language",
+    "you": "the person being spoken to"
+  }
+}

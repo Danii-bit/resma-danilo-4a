@@ -1,0 +1,5 @@
+[
+  { "scroll": 900 },
+  { "shot": "qa_40_result_footer" },
+  { "eval": "JSON.stringify([...document.querySelectorAll('flt-semantics')].map(n=>{const b=n.getBoundingClientRect();const t=(n.getAttribute('aria-label')||n.textContent||'').replace(/\\s+/g,' ').trim();return {l:t.slice(0,45),y:Math.round(b.y),h:Math.round(b.height)}}).filter(o=>o.y>80&&o.y<800&&o.h>20&&o.l&&o.l.length<60))" }
+]

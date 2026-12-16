@@ -1,0 +1,70 @@
+{
+  "instrumented_build": {
+    "selection_beat_ms": 1280,
+    "selection_burst_ms": 2480
+  },
+  "shipping_build": {
+    "selection_beat_ms": 320,
+    "selection_burst_ms": 620
+  },
+  "scale": 4,
+  "reason": "Headless Chrome screencast frames arrive 250-400 ms late, longer than the shipping 320 ms tap beat, so the same animation was recorded from an identical build with both durations multiplied by four.",
+  "frames": 12,
+  "baseline_gold_pixels": 3887,
+  "peak_gold_pixels": 3941,
+  "peak_after_tap_ms_slowmo": 240.0,
+  "peak_after_tap_ms_shipping": 60.0,
+  "gold_pixels_by_frame": [
+    [
+      -0.37,
+      3894
+    ],
+    [
+      -0.31,
+      3900
+    ],
+    [
+      -0.25,
+      3900
+    ],
+    [
+      -0.16,
+      3895
+    ],
+    [
+      -0.1,
+      3895
+    ],
+    [
+      -0.03,
+      3887
+    ],
+    [
+      0.04,
+      3887
+    ],
+    [
+      0.1,
+      3891
+    ],
+    [
+      0.24,
+      3941
+    ],
+    [
+      0.47,
+      19
+    ],
+    [
+      0.55,
+      16
+    ],
+    [
+      0.58,
+      16
+    ]
+  ],
+  "checks": {
+    "sparkle_recorded": false
+  }
+}

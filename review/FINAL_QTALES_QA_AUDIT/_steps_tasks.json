@@ -1,0 +1,6 @@
+[
+  { "tap": "Take Activities" },
+  { "wait": 1800 },
+  { "shot": "qa_16_task1" },
+  { "dump": true }
+]

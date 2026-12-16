@@ -1,0 +1,108 @@
+[word/document.xml] Technological/Pedagogical Innovation Content
+[word/document.xml] Least Learned Competency and Code:EN4LR-I-1 Comprehend literary texts.The target skills           include identifying the main idea, finding key details, sequencing events, and drawing conclusions.
+[word/document.xml] Week
+[word/document.xml] 1
+[word/document.xml] Learning Competency Chunk
+[word/document.xml] Identifying the main idea and key details in a short literary text, understanding unfamiliar words through context and multilingual vocabulary support, and explaining how story events support the main idea.
+[word/document.xml] Learning Objective
+[word/document.xml] At the end of the session, learners will be able to identify the main idea of the story, recognize at least three supporting details, explain at least five target vocabulary words using the Word Help feature, and complete the main game in Individual or Partner Mode.
+[word/document.xml] Activity/Step 1
+[word/document.xml] Example: LEARN
+[word/document.xml] Screen Layout
+[word/document.xml] The screen displays the session title, “Home Sweet Home in Quezon,” an illustration of a family home, and a short introduction explaining that family members can help one another with household tasks.
+[word/document.xml] A Start Learning button opens the lesson. The top of the screen contains a progress indicator, a Home button, and a Word Help guide.
+[word/document.xml] Learning Content
+[word/document.xml] The application explains that the main idea is what a story is mostly about. Key details are important pieces of information that help explain the main idea.
+[word/document.xml] For example, if a story describes family members cleaning, arranging things, and watering plants together, the main idea may be that family members help one another.
+[word/document.xml] Target Vocabulary
+[word/document.xml] Arranged — put things in order. Filipino: Inayos
+[word/document.xml] Cebuano: Gihan-ay
+[word/document.xml] Watered — gave water to plants. Filipino: Diniligan
+[word/document.xml] Cebuano: Gibubuan og tubig
+[word/document.xml] Cooperation — working together to reach a goal.
+[word/document.xml] Filipino: Pagtutulungan
+[word/document.xml] Cebuano: Pagtinabangay
+[word/document.xml] Household — relating to a home and its daily tasks.
+[word/document.xml] Filipino: Pambahay
+[word/document.xml] Cebuano: May kalabotan sa panimalay 5.Responsibility — a task or duty that someone should do.
+[word/document.xml] Filipino: Pananagutan
+[word/document.xml] Cebuano: Responsibilidad
+[word/document.xml] Word Help Interaction
+[word/document.xml] The screen displays five illustrated vocabulary cards. Learners tap a card to view its meaning and translations. They may tap the example sentence to see how the word is used in context. For example:
+[word/document.xml] Word: Arranged
+[word/document.xml] Meaning: Put things in order.
+[word/document.xml] Filipino: Inayos
+[word/document.xml] Cebuano: Gihan-ay
+[word/document.xml] Example: Maria Gleen arranged the plates on the table. The learner presses Back to Lesson to continue.
+[word/document.xml] Activity/Step 2
+[word/document.xml] Example: EXPLORE
+[word/document.xml] Story: A Loving Family
+[word/document.xml] Eric and Jessie Jr. helped their mother clean their home. Maria Gleen arranged the plates on the table. Trexie swept the floor, while Jheffe Love watered the plants outside. Everyone completed a different task. After cleaning, they looked at their tidy home and felt happy because they had worked together.
+[word/document.xml] Screen Layout
+[word/document.xml] The  screen displays the story title at the top, an illustration of the family home in the center, and the story below it in short paragraphs. Each paragraph can be selected for rereading. A speaker button may provide recorded narration if audio is included in the application. Difficult words are visually highlighted as optional vocabulary prompts.
+[word/document.xml] Interactive Features
+[word/document.xml] Tap a difficult word to open Word Help.
+[word/document.xml] Select Read Again to reread the story.
+[word/document.xml] Use Previous and Next to move between paragraphs.
+[word/document.xml] Select Main Idea Hint to review what a main idea means.
+[word/document.xml] Comprehension Questions
+[word/document.xml] Question 1: What is the story mainly about?
+[word/document.xml] Answer: Family members helping one another with household tasks. Question 2: Who arranged the plates? Answer: Maria Gleen.
+[word/document.xml] Question 3: What did Trexie do? Answer: Trexie swept the floor. Question 4: Who watered the plants? Answer: Jheffe Love.
+[word/document.xml] Question 5: Why were the family members happy after cleaning? Answer: They were happy because they worked together and made their home tidy.
+[word/document.xml] Activity/Step 3
+[word/document.xml] Example: SIMULATE
+[word/document.xml] The screen provides guided practice before the main game.
+[word/document.xml] Practice Activity 1: Main Idea or Detail? Learners see statements and choose whether each one is a main idea or a supporting detail.
+[word/document.xml] “The family helped one another.
+[word/document.xml] ” — Main idea
+[word/document.xml] “Trexie swept the floor.”
+[word/document.xml] — Supporting detail
+[word/document.xml] “Maria Gleen arranged the plates.”
+[word/document.xml] — Supporting detail
+[word/document.xml] Practice Activity 2: Complete the Sentence
+[word/document.xml] Learners select the correct vocabulary word to complete each sentence. 1.Maria Gleen ____ the plates on the table.
+[word/document.xml] Answer: arranged
+[word/document.xml] Jheffe Love ____ the plants.
+[word/document.xml] Answer: watered
+[word/document.xml] The family showed ____ by working together.
+[word/document.xml] Answer: cooperation
+[word/document.xml] Practice Activity 3: Explain the Word
+[word/document.xml] Learners select a word and match it with its meaning. They can open Word Help at any time.
+[word/document.xml] Individual Mode: The learner completes each practice item independently.
+[word/document.xml] Partner Mode: Partners discuss the answer before selecting it. They take turns choosing words and explaining their meanings.
+[word/document.xml] Activity/Step 4
+[word/document.xml] Example: PLAY
+[word/document.xml] Main Game: Build the Main Idea Game Objective: Identify the main idea and supporting details from the story.
+[word/document.xml] Screen Layout The screen shows a picture of the family home and a large empty space labeled “Build the Main Idea.” Below it are sentence tiles that learners can select to complete the activity.
+[word/document.xml] Game Questions
+[word/document.xml] Choose the best main idea.
+[word/document.xml] The family bought a new house.
+[word/document.xml] The family helped one another clean their home.
+[word/document.xml] The family went to school.
+[word/document.xml] Correct answer: B.
+[word/document.xml] Which detail supports the main idea?
+[word/document.xml] Trexie swept the floor.
+[word/document.xml] The family went swimming.
+[word/document.xml] The mother bought new clothes.
+[word/document.xml] Correct answer: A.
+[word/document.xml] Who arranged the plates?
+[word/document.xml] Eric
+[word/document.xml] Maria Gleen
+[word/document.xml] Jheffe Love
+[word/document.xml] Correct answer: B.
+[word/document.xml] What does cooperation mean?
+[word/document.xml] Working together
+[word/document.xml] Working alone all the time
+[word/document.xml] Leaving a task unfinished
+[word/document.xml] Correct answer: A.
+[word/document.xml] What lesson can learners get from the story?
+[word/document.xml] Only one person should do all the tasks.
+[word/document.xml] Helping one another can make tasks easier.
+[word/document.xml] Household tasks are never important.
+[word/document.xml] Correct answer: B.
+[word/document.xml] Scoring and Feedback Each correct answer earns one point, for a maximum of five points. Incorrect answers receive a hint and an opportunity to try again. The app displays the score and a short explanation after the activity.
+[word/document.xml] In Partner Mode, the pair discusses each question before selecting an answer. In Individual Mode, the learner answers independently.
+[word/header1.xml] center-25400
+[word/header1.xml] Republic of the Philippines
+[word/header1.xml] North Eastern Mindanao State University

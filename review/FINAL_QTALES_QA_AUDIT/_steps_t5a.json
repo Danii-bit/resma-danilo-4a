@@ -1,0 +1,6 @@
+[
+  { "tapxy": "195,513" },
+  { "wait": 900 },
+  { "eval": "JSON.stringify([...document.querySelectorAll('flt-semantics')].map(n=>{const b=n.getBoundingClientRect();const t=(n.getAttribute('aria-label')||n.textContent||'').replace(/\\s+/g,' ').trim();return {l:t.slice(0,45),y:Math.round(b.y),h:Math.round(b.height)}}).filter(o=>o.y>60&&o.h>30&&o.h<120&&o.l&&o.l.length<50))" },
+  { "shot": "qa_27_task5_after1" }
+]

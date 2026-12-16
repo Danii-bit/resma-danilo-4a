@@ -1,0 +1,8 @@
+[
+  { "tapxy": "195,181" },
+  { "tapxy": "195,412" },
+  { "tapxy": "195,642" },
+  { "wait": 900 },
+  { "shot": "qa_18_match_answered" },
+  { "dump": true }
+]

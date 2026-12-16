@@ -1,0 +1,8 @@
+[
+  { "tap": "watered" },
+  { "wait": 900 },
+  { "tap": "Continue" },
+  { "wait": 1400 },
+  { "shot": "qa_25_task4" },
+  { "dump": true }
+]

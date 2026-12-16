@@ -1,0 +1,29 @@
+{
+    "id":  2,
+    "title":  "The Mountain That Listens",
+    "location":  "The Mountain Trail",
+    "environment":  "mountain",
+    "illustration":  "mountain",
+    "map_note":  "Where the wind stops",
+    "map_position":  {
+                         "x":  0.68,
+                         "y":  0.175
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "A tall mountain watches the road below. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "mountain",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of The Mountain That Listens will be placed here when the client supplies the localized legend material for The Mountain Trail."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}

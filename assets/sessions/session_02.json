@@ -1,0 +1,400 @@
+{
+  "id": 2,
+  "session": 2,
+  "title": "The Helpful Neighbors",
+  "location": "The neighbourhood",
+  "environment": "village",
+  "illustration": "village",
+  "map_note": "Where kindness lives",
+  "map_position": {
+    "x": 0.68,
+    "y": 0.175
+  },
+  "is_placeholder": false,
+  "content_ready": true,
+  "content_status": "ready",
+  "required_score": 0.8,
+  "description": "Children help an elderly neighbour carry heavy bags.",
+  "competency": "Identify word meanings, recognize important details, identify the main idea, and draw conclusions from characters' actions.",
+  "competency_chunk": "Identify the meaning of unfamiliar words in a literary text, recognize important details, identify the main idea, and draw a conclusion based on the characters' actions.",
+  "learning_objective": "At the end of the session, Grade 4 learners should be able to identify the meanings of selected words, recognize important details in the story, state its main idea, and explain the lesson about helping others.",
+  "learn_title": "Learn About Helpful Neighbors",
+  "learn_intro": "Help learners understand vocabulary and reading comprehension skills before reading the story.",
+  "learn_body": [
+    "Each vocabulary card contains a word, a simple English meaning, a Filipino translation, and a Cebuano translation.",
+    "Learners tap each vocabulary card, read the meaning, and connect the word to its illustration. The application provides simple examples related to helping neighbors. Learners may revisit the cards whenever they encounter unfamiliar words in the story."
+  ],
+  "designated_game": "word_search",
+  "pages": [
+    {
+      "text": "One day, Jio saw an elderly man in the community.",
+      "illustration": "village"
+    },
+    {
+      "text": "The man carried two big bags. He was slow and tired. \"Let us help him,\" said Jio.",
+      "illustration": "village"
+    },
+    {
+      "text": "Mark Russel and Laica assisted him. They took the bags. Katelyn ran to the gate and got it open. Andrei set the bags on the table.",
+      "illustration": "village"
+    },
+    {
+      "text": "The man smiled. \"Thank you, kids!\" he said. They all felt glad. They had shown kindness to a man near their home.",
+      "illustration": "village"
+    }
+  ],
+  "explore_questions": [
+    {
+      "id": "s2_q1",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who noticed the elderly neighbor carrying heavy bags?",
+      "choices": [
+        "Jio",
+        "Katelyn",
+        "Andrei"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Jio noticed the elderly neighbor carrying heavy bags.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_q2",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What was the neighbor carrying?",
+      "choices": [
+        "Heavy bags",
+        "Books",
+        "Flowers"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "The neighbor was carrying heavy bags.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_q3",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who helped carry the bags?",
+      "choices": [
+        "Mark Russel and Laica",
+        "Katelyn and Andrei",
+        "Jio"
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Mark Russel and Laica assisted him and took the bags.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_q4",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "What did Katelyn do?",
+      "choices": [
+        "She opened the gate.",
+        "She carried the heavy bags.",
+        "She set the bags on the table."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "Katelyn ran to the gate and got it open.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_q5",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "What is the main idea of the story?",
+      "choices": [
+        "The children helped their elderly neighbor.",
+        "The children went to the market.",
+        "The children played inside the house."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "The children helped their elderly neighbor.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_q6",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What lesson can we learn from the story?",
+      "choices": [
+        "We should be kind and help others when we can.",
+        "We should keep to ourselves and not talk to anyone.",
+        "We should hurry home before the sun goes down."
+      ],
+      "answer": 0,
+      "hint": "",
+      "explanation": "We should be kind and help others when we can.",
+      "sentence": ""
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "elderly",
+      "meaning": "an older person",
+      "filipino": "Matanda",
+      "cebuano": "Tigulang",
+      "example": "Jio saw an elderly man in the community."
+    },
+    {
+      "word": "kindness",
+      "meaning": "being caring and helpful",
+      "filipino": "Kabaitan",
+      "cebuano": "Pagkamaayo",
+      "example": "They had shown kindness to a man near their home."
+    },
+    {
+      "word": "community",
+      "meaning": "people living in the same area",
+      "filipino": "Pamayanan",
+      "cebuano": "Komunidad",
+      "example": "Jio saw an elderly man in the community."
+    },
+    {
+      "word": "assisted",
+      "meaning": "helped someone",
+      "filipino": "Tinulungan",
+      "cebuano": "Gitabangan",
+      "example": "Mark Russel and Laica assisted him."
+    },
+    {
+      "word": "carried",
+      "meaning": "held and moved something",
+      "filipino": "Dinala",
+      "cebuano": "Gidala",
+      "example": "The man carried two big bags."
+    }
+  ],
+  "activities": [
+    {
+      "id": "s2_sim_elderly",
+      "type": "multiple_choice",
+      "skill": "vocabulary",
+      "prompt": "Choose the meaning of elderly.",
+      "choices": [
+        "A young child",
+        "An older person",
+        "A school building"
+      ],
+      "answer": 1,
+      "hint": "Look at the Word Help card for elderly.",
+      "explanation": "Elderly means an older person.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_sim_bags",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Complete the sentence: Jio saw his neighbor carrying heavy _____.",
+      "choices": [
+        "bags",
+        "books",
+        "flowers"
+      ],
+      "answer": 0,
+      "hint": "What was heavy in the story?",
+      "explanation": "The neighbor was carrying heavy bags.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_sim_gate",
+      "type": "multiple_choice",
+      "skill": "detail",
+      "prompt": "Who opened the gate?",
+      "choices": [
+        "Laica",
+        "Katelyn",
+        "Jio"
+      ],
+      "answer": 1,
+      "hint": "Reread the part about the gate.",
+      "explanation": "Katelyn ran to the gate and got it open.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_sim_main_idea",
+      "type": "multiple_choice",
+      "skill": "main_idea",
+      "prompt": "Choose the best main idea.",
+      "choices": [
+        "The children helped their elderly neighbor.",
+        "The children went to the market.",
+        "The children played inside the house."
+      ],
+      "answer": 0,
+      "hint": "What did the children do in the story?",
+      "explanation": "The children helped their elderly neighbor.",
+      "sentence": ""
+    },
+    {
+      "id": "s2_sim_conclusion",
+      "type": "multiple_choice",
+      "skill": "inference",
+      "prompt": "What can you conclude about the children?",
+      "choices": [
+        "They are helpful.",
+        "They are careless.",
+        "They do not care about others."
+      ],
+      "answer": 0,
+      "hint": "What did the children actually do?",
+      "explanation": "They are helpful, because they helped the neighbor carry the bags.",
+      "sentence": ""
+    }
+  ],
+  "game_content": {
+    "word_search": {
+      "title": "Word Search — Find the Helpful Words!",
+      "intro": "Find each target word in the letter grid, then answer the story questions.",
+      "grid_size": 10,
+      "words": [
+        {
+          "word": "KINDNESS",
+          "meaning": "being caring and helpful"
+        },
+        {
+          "word": "ELDERLY",
+          "meaning": "an older person"
+        },
+        {
+          "word": "COMMUNITY",
+          "meaning": "people living in the same area"
+        },
+        {
+          "word": "ASSISTED",
+          "meaning": "helped someone"
+        },
+        {
+          "word": "CARRIED",
+          "meaning": "held and moved something"
+        }
+      ],
+      "questions": [
+        {
+          "id": "s2_game_q1",
+          "prompt": "Who noticed the elderly neighbor?",
+          "choices": [
+            "Jio",
+            "Katelyn",
+            "Andrei"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "explanation": "Jio noticed the elderly neighbor carrying heavy bags."
+        },
+        {
+          "id": "s2_game_q2",
+          "prompt": "What does kindness mean?",
+          "choices": [
+            "Being careless",
+            "Being caring and helpful",
+            "Leaving a task unfinished"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "explanation": "Kindness means being caring and helpful."
+        },
+        {
+          "id": "s2_game_q3",
+          "prompt": "What did Mark Russel and Laica do?",
+          "choices": [
+            "They opened the gate.",
+            "They set the bags on the table.",
+            "They helped carry the bags."
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "explanation": "Mark Russel and Laica assisted him and took the bags."
+        },
+        {
+          "id": "s2_game_q4",
+          "prompt": "What is the main idea of the story?",
+          "choices": [
+            "The children helped their elderly neighbor.",
+            "The children went to the market.",
+            "The children played inside the house."
+          ],
+          "answer": 0,
+          "skill": "main_idea",
+          "explanation": "The children helped their elderly neighbor."
+        },
+        {
+          "id": "s2_game_q5",
+          "prompt": "What lesson does the story teach?",
+          "choices": [
+            "We should help others and show kindness.",
+            "Heavy bags are easy to carry alone.",
+            "We should not speak to our neighbors."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "explanation": "The story teaches us to help others and show kindness."
+        }
+      ]
+    }
+  },
+  "word_help": {
+    "a": "a word we use before one thing",
+    "all": "every one",
+    "an": "a word we use before a vowel sound",
+    "and": "a word that joins two things",
+    "andrei": "the name of a boy in the story",
+    "assisted": "helped someone",
+    "bags": "containers for carrying things",
+    "big": "large",
+    "carried": "held and moved something",
+    "community": "people living in the same area",
+    "day": "a period of 24 hours",
+    "elderly": "an older person",
+    "felt": "knew in the body or the heart",
+    "gate": "a door that closes off a place",
+    "glad": "happy",
+    "got": "received or obtained",
+    "had": "owned or experienced in the past",
+    "he": "that boy or man",
+    "help": "do something for someone",
+    "him": "that boy or man",
+    "home": "the place where a family lives",
+    "in": "inside or within",
+    "it": "the thing being talked about",
+    "jio": "the name of a boy in the story",
+    "katelyn": "the name of a girl in the story",
+    "kids": "children",
+    "kindness": "being caring and helpful",
+    "laica": "the name of a girl in the story",
+    "let": "allow",
+    "man": "an adult male person",
+    "mark": "the name of a boy in the story",
+    "near": "close to",
+    "on": "touching the surface of",
+    "one": "the number 1",
+    "open": "not shut",
+    "ran": "moved quickly on foot",
+    "russel": "the second name of Mark",
+    "said": "spoke words",
+    "saw": "used the eyes to see",
+    "set": "put in place or prepared",
+    "shown": "let someone see",
+    "slow": "not fast",
+    "smiled": "showed happiness with the face",
+    "table": "a flat piece of furniture with legs",
+    "thank": "say that you are grateful",
+    "the": "a word used before a known thing",
+    "their": "belonging to them",
+    "they": "those people",
+    "tired": "needing rest",
+    "to": "towards, or used before a verb",
+    "took": "picked up or carried",
+    "two": "the number 2",
+    "us": "the person speaking and others",
+    "was": "a form of the word be, in the past",
+    "you": "the person being spoken to"
+  }
+}

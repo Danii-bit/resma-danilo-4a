@@ -1,0 +1,6 @@
+[
+  { "tapxy": "195,750" },
+  { "wait": 2500 },
+  { "shot": "qa_41_map_unlocked" },
+  { "dump": true }
+]

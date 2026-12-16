@@ -1,0 +1,29 @@
+{
+    "id":  8,
+    "title":  "The Landmark of Our People",
+    "location":  "The Stone Landmark",
+    "environment":  "landmark",
+    "illustration":  "landmark",
+    "map_note":  "Where we remember",
+    "map_position":  {
+                         "x":  0.67,
+                         "y":  0.92
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "A stone landmark stands for the people who built this community. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "landmark",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of The Landmark of Our People will be placed here when the client supplies the localized legend material for The Stone Landmark."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}

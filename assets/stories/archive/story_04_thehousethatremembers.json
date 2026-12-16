@@ -1,0 +1,29 @@
+{
+    "id":  4,
+    "title":  "The House That Remembers",
+    "location":  "The Old House",
+    "environment":  "old_house",
+    "illustration":  "old_house",
+    "map_note":  "Where stories are kept",
+    "map_position":  {
+                         "x":  0.7,
+                         "y":  0.425
+                     },
+    "is_placeholder":  true,
+    "placeholder_note":  "PLACEHOLDER STORY - replace with client legend",
+    "content_ready":  false,
+    "required_score":  0.8,
+    "description":  "An old house holds the memories of many families. Its legend will be told here.",
+    "pages":  [
+                  {
+                      "illustration":  "old_house",
+                      "text":  "PLACEHOLDER STORY - replace with client legend. This location is ready and waiting. The story of The House That Remembers will be placed here when the client supplies the localized legend material for The Old House."
+                  }
+              ],
+    "vocabulary":  [
+
+                   ],
+    "activities":  [
+
+                   ]
+}
